@@ -1,4 +1,4 @@
-# TRAVEL KZ12 — https://mangistautravel.kz
+# TRAVEL KZ12 — https://travel-kz12.com
 # Открыт для индексации целиком.
 
 User-agent: *
@@ -7,4 +7,4 @@ Allow: /
 # Служебный скрипт доставки форм — в поиске ему делать нечего
 Disallow: /apps-script-reviews.js
 
-Sitemap: https://mangistautravel.kz/sitemap.xml
+Sitemap: https://travel-kz12.com/sitemap.xml
