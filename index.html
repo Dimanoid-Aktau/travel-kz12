@@ -1805,6 +1805,20 @@
     @media (max-width: 1199px) {
       .nav-links, .nav-right { display: none; }
       .nav-burger { display: flex; }
+      /* Chat moves out of the header to float above the back-to-top arrow;
+         the burger then sits on the right (where the chat used to be). */
+      .nav-chat {
+        display: block;
+        position: fixed;
+        right: 16px;
+        bottom: 76px; /* above #btt (bottom 20px + ~44px height) */
+        z-index: 801;
+      }
+      .nav-chat-menu {
+        top: auto;
+        bottom: calc(100% + 12px);
+        transform-origin: bottom right;
+      }
     }
 
     @media (max-width: 1024px) {
@@ -1834,20 +1848,6 @@
       .nav-logo img { height: 34px; }
       .nav-links, .nav-right { display: none; }
       .nav-burger { display: flex; }
-      /* Chat moves out of the header to float above the back-to-top arrow;
-         the burger then sits on the right (where the chat used to be). */
-      .nav-chat {
-        display: block;
-        position: fixed;
-        right: 16px;
-        bottom: 76px; /* above #btt (bottom 20px + ~44px height) */
-        z-index: 801;
-      }
-      .nav-chat-menu {
-        top: auto;
-        bottom: calc(100% + 12px);
-        transform-origin: bottom right;
-      }
 
       /* Hero — show still image instead of the video on mobile */
       .hero-video { display: none; }
