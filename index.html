@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- SEO Primary -->
-  <title>Туры по Мангистау — Бозжыра, Тузбаир, Шеркала, Долина шаров | MangistauTravel</title>
-  <meta name="description" content="Авторские туры по Мангистау: Бозжыра, Тузбаир, Гора Шеркала, Долина шаров. Джиппинг, пешие маршруты, групповые и индивидуальные туры из Актау. Забронируй приключение!">
+  <title>Туры по Мангистау — Бозжыра, Тузбаир, Шеркала | TRAVEL KZ12</title>
+  <meta name="description" content="Авторские туры по Мангистау: Бозжыра, Тузбаир, Шеркала, Долина шаров. Джиппинг и пешие маршруты из Актау, группы и индивидуально.">
   <meta name="keywords" content="туры по Мангистау, туры Мангистау 2024, Бозжыра тур, Тузбаир, Долина шаров Мангистау, гора Шеркала, туры из Актау, джиппинг Мангистау, туры по Казахстану, Мангыстау">
   <meta name="author" content="MangistauTravel">
   <meta name="robots" content="index, follow">
@@ -1800,6 +1800,13 @@
     /* ============================================================
        RESPONSIVE — TABLET (≤1024px)
     ============================================================ */
+    /* Шапке нужно ~1240px: логотип и правый блок не ужимаются и налезают
+       на меню. Ниже — бургер, в нём те же ссылки, языки и соцсети. */
+    @media (max-width: 1199px) {
+      .nav-links, .nav-right { display: none; }
+      .nav-burger { display: flex; }
+    }
+
     @media (max-width: 1024px) {
       #nav, #nav.solid { padding-left: 28px; padding-right: 28px; }
       .nav-logo img { height: 48px; }
