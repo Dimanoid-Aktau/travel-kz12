@@ -33,6 +33,7 @@ var SECTIONS = [
   ['reviews', 'Отзывы'],
   ['nav',     'Меню'],
   ['footer',  'Подвал'],
+  ['ph',      'Подсказки в полях формы'],
   ['wx',      'Погода']
 ];
 
@@ -73,6 +74,41 @@ function setField(html, key, inner) {
     '(<(\\w+)([^>]*\\bdata-i18n="' + key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '"[^>]*)>)([\\s\\S]*?)(</\\2>)', 'g');
   var next = html.replace(re, function (_, open, tag, attrs, old, close) { hits++; return open + inner + close; });
   if (!hits) throw new Error('Поле не найдено в разметке: ' + key);
+  return next;
+}
+
+/* Подсказки внутри полей формы («Ваше имя») живут в атрибуте placeholder,
+   а не в тексте узла. Сборщик их переводит, поэтому править их тоже надо. */
+var PH_RE = /<[^>]*\bdata-i18n-ph="([^"]+)"[^>]*>/g;
+
+function phValue(tag) {
+  var m = tag.match(/\bplaceholder="([^"]*)"/);
+  return m ? m[1] : '';
+}
+
+function extractPlaceholders(html) {
+  var out = [], seen = {}, m;
+  PH_RE.lastIndex = 0;
+  while ((m = PH_RE.exec(html))) {
+    if (seen[m[1]]) continue;
+    seen[m[1]] = true;
+    out.push({ key: m[1], section: sectionOf(m[1]), html: phValue(m[0]), rich: false, ph: true });
+  }
+  return out;
+}
+
+function setPlaceholder(html, key, value) {
+  if (/[<>]/.test(value)) throw new Error('В подсказке нельзя использовать < и >');
+  var safe = value.replace(/"/g, '&quot;'), hits = 0;
+  PH_RE.lastIndex = 0;
+  var next = html.replace(PH_RE, function (tag, k) {
+    if (k !== key) return tag;
+    hits++;
+    return /\bplaceholder="/.test(tag)
+      ? tag.replace(/\bplaceholder="[^"]*"/, 'placeholder="' + safe + '"')
+      : tag.replace(/^<(\w+)/, '<$1 placeholder="' + safe + '"');
+  });
+  if (!hits) throw new Error('Подсказка не найдена: ' + key);
   return next;
 }
 
@@ -141,6 +177,7 @@ function writeDict(html, T) {
 
 if (typeof module !== 'undefined') module.exports = {
   SECTIONS: SECTIONS, extractFields: extractFields, setField: setField,
+  extractPlaceholders: extractPlaceholders, setPlaceholder: setPlaceholder,
   extractPrices: extractPrices, setPrice: setPrice,
   readDict: readDict, writeDict: writeDict
 };

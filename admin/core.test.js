@@ -9,7 +9,7 @@ let n = 0;
 const ok = (name, fn) => { fn(); console.log('  ок —', name); n++; };
 
 ok('поля находятся и разложены по разделам', () => {
-  const f = c.extractFields(html);
+  const f = c.extractFields(html).concat(c.extractPlaceholders(html));
   assert.ok(f.length > 100, 'полей слишком мало: ' + f.length);
   const noSection = f.filter(x => x.section === 'Прочее');
   assert.deepStrictEqual(noSection.map(x => x.key), [], 'ключи без раздела');
@@ -82,6 +82,20 @@ ok('вне словаря файл не тронут', () => {
   const out = c.writeDict(html, c.readDict(html));
   const cut = s => s.replace(/const T = \{[\s\S]*?\n    \};/, '«словарь»');
   assert.strictEqual(cut(out), cut(html), 'изменилось что-то за пределами словаря');
+});
+
+
+ok('подсказки в полях формы читаются и пишутся', () => {
+  const p = c.extractPlaceholders(html);
+  assert.ok(p.length >= 5, 'подсказок найдено ' + p.length);
+  assert.ok(p.every(x => x.html), 'есть подсказка с пустым текстом');
+  let out = html;
+  p.forEach(x => { out = c.setPlaceholder(out, x.key, x.html); });
+  assert.strictEqual(out, html, 'файл изменился при записи прежних подсказок');
+  assert.ok(c.setPlaceholder(html, p[0].key, 'Проверка').includes('placeholder="Проверка"'));
+  assert.throws(() => c.setPlaceholder(html, 'нет.такой', 'x'), /не найдена/);
+  assert.throws(() => c.setPlaceholder(html, p[0].key, '<b>зло</b>'), /нельзя использовать/);
+  assert.ok(c.setPlaceholder(html, p[0].key, 'Имя "как в паспорте"').includes('&quot;'));
 });
 
 console.log('\n  проверок пройдено:', n);

@@ -194,7 +194,7 @@ function fieldBox(f) {
         btn.removeAttribute('disabled');
         msg.className = 'msg bad'; msg.textContent = 'Ошибка: ' + e.message;
       })
-      .saveText(f.key, value);
+      .saveText(f.key, value, !!f.ph);
   };
   return wrap;
 }

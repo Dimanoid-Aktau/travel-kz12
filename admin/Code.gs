@@ -100,7 +100,7 @@ function editFile(path, message, change) {
 function loadContent() {
   var html = ghRead('index.html').text;
   var T = readDict(html);
-  var fields = extractFields(html).map(function (f) {
+  var fields = extractFields(html).concat(extractPlaceholders(html)).map(function (f) {
     f.translated = LANGS.every(function (l) { return T[l] && T[l][f.key]; });
     return f;
   });
@@ -129,12 +129,12 @@ function listImages() {
   });
 }
 
-function saveText(key, value) {
+function saveText(key, value, isPlaceholder) {
   if (!key) throw new Error('Не указано поле');
   var tr = {};
   LANGS.forEach(function (l) { tr[l] = translate(value, l); });
   var r = editFile('index.html', 'Правка текста из админки: ' + key, function (html) {
-    var out = setField(html, key, value);
+    var out = isPlaceholder ? setPlaceholder(html, key, value) : setField(html, key, value);
     var T = readDict(out);
     LANGS.forEach(function (l) { if (T[l]) T[l][key] = tr[l]; });
     return writeDict(out, T);
