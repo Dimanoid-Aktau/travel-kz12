@@ -88,8 +88,44 @@ for (const [lang, meta] of Object.entries(META)) {
      перепишет английскую страницу и она разойдётся с canonical. */
   h = h.replace('apply(detect());', `apply('${lang}');`);
 
+  /* С языковой главной ссылки на туры должны вести на переведённые страницы. */
+  h = h.replace(/href="tour-([1-5])\.html"/g, `href="tour-$1-${lang}.html"`);
+
   writeFileSync(`${lang}.html`, h);
   console.log(`${lang}.html — переведено узлов: ${nodes}`);
   built++;
 }
-console.log(`готово, страниц: ${built}`);
+console.log(`готово, главных страниц: ${built}`);
+
+/* ── Страницы туров ──────────────────────────────────────────────
+   Переводы лежат в tools/tour-i18n.json: ключ — русская строка как
+   она стоит в разметке, значение — четыре языка. */
+const TOURS = JSON.parse(readFileSync('tools/tour-i18n.json', 'utf8'));
+/* Длинные строки заменяем первыми: иначе «Фото 1» откусило бы начало
+   у «Фото 10», а короткое «Шеркала» — кусок длинного заголовка. */
+const KEYS = Object.keys(TOURS).sort((a, b) => b.length - a.length);
+
+let tbuilt = 0;
+for (let n = 1; n <= 5; n++) {
+  const base = readFileSync(`tour-${n}.html`, 'utf8');
+  for (const [lang, meta] of Object.entries(META)) {
+    let h = base, hits = 0;
+    for (const k of KEYS) {
+      const v = TOURS[k][lang];
+      if (!v) continue;
+      const parts = h.split(k);
+      if (parts.length > 1) { hits += parts.length - 1; h = parts.join(v); }
+    }
+    h = h.replace('<html lang="ru">', `<html lang="${lang}">`);
+    h = h.replace(`<link rel="canonical" href="${SITE}/tour-${n}.html">`,
+                  `<link rel="canonical" href="${SITE}/tour-${n}-${lang}.html">`);
+    h = setMeta(h, 'property="og:url"', `${SITE}/tour-${n}-${lang}.html`);
+    h = setMeta(h, 'property="og:locale"', meta.locale);
+    /* Шапка, кнопки и подвал ведут на главную — на свою языковую. */
+    h = h.split('href="index.html').join(`href="${lang}.html`);
+    writeFileSync(`tour-${n}-${lang}.html`, h);
+    if (lang === 'en') console.log(`tour-${n}: заменено строк ${hits}`);
+    tbuilt++;
+  }
+}
+console.log(`готово, страниц туров: ${tbuilt}`);

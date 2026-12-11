@@ -1,0 +1,806 @@
+{
+ "1050 € с человека · 3150 € за джип": {
+  "de": "1.050 € pro Person · 3.150 € pro Jeep",
+  "en": "€1,050 per person · €3,150 per jeep",
+  "fr": "1 050 € par personne · 3 150 € par 4×4",
+  "it": "1.050 € a persona · 3.150 € per jeep"
+ },
+ "1200 € с человека · 3600 € за машину": {
+  "de": "1.200 € pro Person · 3.600 € pro Fahrzeug",
+  "en": "€1,200 per person · €3,600 per vehicle",
+  "fr": "1 200 € par personne · 3 600 € par véhicule",
+  "it": "1.200 € a persona · 3.600 € per veicolo"
+ },
+ "150 € с человека · 350 € за машину": {
+  "de": "150 € pro Person · 350 € pro Fahrzeug",
+  "en": "€150 per person · €350 per vehicle",
+  "fr": "150 € par personne · 350 € par véhicule",
+  "it": "150 € a persona · 350 € per veicolo"
+ },
+ "450 € с человека · 1350 € за машину": {
+  "de": "450 € pro Person · 1.350 € pro Fahrzeug",
+  "en": "€450 per person · €1,350 per vehicle",
+  "fr": "450 € par personne · 1 350 € par véhicule",
+  "it": "450 € a persona · 1.350 € per veicolo"
+ },
+ "750 € с человека · 2250 € за машину": {
+  "de": "750 € pro Person · 2.250 € pro Fahrzeug",
+  "en": "€750 per person · €2,250 per vehicle",
+  "fr": "750 € par personne · 2 250 € par véhicule",
+  "it": "750 € a persona · 2.250 € per veicolo"
+ },
+ "TRAVEL KZ12 · Актау, Казахстан ·": {
+  "de": "TRAVEL KZ12 · Aktau, Kasachstan ·",
+  "en": "TRAVEL KZ12 · Aktau, Kazakhstan ·",
+  "fr": "TRAVEL KZ12 · Aktaou, Kazakhstan ·",
+  "it": "TRAVEL KZ12 · Aktau, Kazakistan ·"
+ },
+ "TRAVEL KZ12 — на главную": {
+  "de": "TRAVEL KZ12 — zur Startseite",
+  "en": "TRAVEL KZ12 — home",
+  "fr": "TRAVEL KZ12 — accueil",
+  "it": "TRAVEL KZ12 — home"
+ },
+ "Айракты (Долина Замков)": {
+  "de": "Airakty (Tal der Schlösser)",
+  "en": "Airakty (Valley of Castles)",
+  "fr": "Airakty (vallée des Châteaux)",
+  "it": "Airakty (Valle dei Castelli)"
+ },
+ "Айракты — Долина Замков": {
+  "de": "Airakty — Tal der Schlösser",
+  "en": "Airakty — Valley of Castles",
+  "fr": "Airakty — vallée des Châteaux",
+  "it": "Airakty — Valle dei Castelli"
+ },
+ "Берите только самое необходимое: багажник джипа занят экипировкой, водой и провизией на всю группу, поэтому места под личные вещи немного.": {
+  "de": "Nehmen Sie nur das Nötigste mit: Der Kofferraum des Jeeps ist mit Ausrüstung, Wasser und Proviant für die ganze Gruppe belegt, für persönliche Sachen bleibt wenig Platz.",
+  "en": "Bring only the essentials: the jeep's boot is taken up by equipment, water and provisions for the whole group, so there is little room for personal belongings.",
+  "fr": "N'emportez que l'essentiel : le coffre du 4×4 est occupé par le matériel, l'eau et les provisions de tout le groupe, il reste donc peu de place pour les affaires personnelles.",
+  "it": "Portate solo lo stretto necessario: il bagagliaio del fuoristrada è occupato da attrezzatura, acqua e provviste per tutto il gruppo, quindi lo spazio per gli effetti personali è poco."
+ },
+ "Берите только самое необходимое: багажник джипа занят экипировкой, водой и провизией на всю группу, поэтому места под личные вещи немного. Палатку, спальник и посуду брать не нужно — лагерное снаряжение полностью наше.": {
+  "de": "Nehmen Sie nur das Nötigste mit: Der Kofferraum des Jeeps ist mit Ausrüstung, Wasser und Proviant für die ganze Gruppe belegt, für persönliche Sachen bleibt wenig Platz. Zelt, Schlafsack und Geschirr brauchen Sie nicht — die Campingausrüstung stellen wir komplett.",
+  "en": "Bring only the essentials: the jeep's boot is taken up by equipment, water and provisions for the whole group, so there is little room for personal belongings. You do not need a tent, sleeping bag or cookware — all camping gear is ours.",
+  "fr": "N'emportez que l'essentiel : le coffre du 4×4 est occupé par le matériel, l'eau et les provisions de tout le groupe, il reste donc peu de place pour les affaires personnelles. Tente, sac de couchage et vaisselle sont inutiles — tout le matériel de camp est fourni par nos soins.",
+  "it": "Portate solo lo stretto necessario: il bagagliaio del fuoristrada è occupato da attrezzatura, acqua e provviste per tutto il gruppo, quindi lo spazio per gli effetti personali è poco. Tenda, sacco a pelo e stoviglie non servono — l'attrezzatura da campo la forniamo noi."
+ },
+ "Бозжыра": {
+  "de": "Bozzhyra",
+  "en": "Bozzhyra",
+  "fr": "Bozzhyra",
+  "it": "Bozzhyra"
+ },
+ "Бокты": {
+  "de": "Bokty",
+  "en": "Bokty",
+  "fr": "Bokty",
+  "it": "Bokty"
+ },
+ "Бронирование": {
+  "de": "Buchung",
+  "en": "Booking",
+  "fr": "Réservation",
+  "it": "Prenotazione"
+ },
+ "ВОСЬМИДНЕВНЫЙ ТУР": {
+  "de": "ACHTTAGESTOUR",
+  "en": "EIGHT-DAY TOUR",
+  "fr": "CIRCUIT DE HUIT JOURS",
+  "it": "TOUR DI OTTO GIORNI"
+ },
+ "ВОСЬМИДНЕВНЫЙ ТУР — Все точки семидневного маршрута + впадина Карынжарык": {
+  "de": "ACHTTAGESTOUR — alle Stationen der siebentägigen Route + die Senke Karynzharyk",
+  "en": "EIGHT-DAY TOUR — every stop of the seven-day route + the Karynzharyk depression",
+  "fr": "CIRCUIT DE HUIT JOURS — toutes les étapes de l'itinéraire de sept jours + la dépression de Karynzharyk",
+  "it": "TOUR DI OTTO GIORNI — tutte le tappe dell'itinerario di sette giorni + la depressione di Karynzharyk"
+ },
+ "Включено": {
+  "de": "Inbegriffen",
+  "en": "Included",
+  "fr": "Inclus",
+  "it": "Incluso"
+ },
+ "Вода и чай на маршруте": {
+  "de": "Wasser und Tee unterwegs",
+  "en": "Water and tea along the route",
+  "fr": "Eau et thé sur le parcours",
+  "it": "Acqua e tè lungo il percorso"
+ },
+ "Вопросы?": {
+  "de": "Fragen?",
+  "en": "Questions?",
+  "fr": "Des questions ?",
+  "it": "Domande?"
+ },
+ "Восемь дней от побережья Каспия через подземные некрополи, долины шаров и замков, плато Тузбаир и Бозжыра к самым дальним точкам полуострова. Настоящая экспедиция в сердце дикого Казахстана.": {
+  "de": "Acht Tage von der Kaspischen Küste durch unterirdische Nekropolen, Täler der Kugeln und Schlösser, die Plateaus Tuzbair und Bozzhyra bis zu den entferntesten Punkten der Halbinsel. Eine echte Expedition ins Herz des wilden Kasachstan.",
+  "en": "Eight days from the Caspian shore through underground necropolises, valleys of balls and castles, the Tuzbair and Bozzhyra plateaus, to the furthest points of the peninsula. A true expedition into the heart of wild Kazakhstan.",
+  "fr": "Huit jours depuis la côte caspienne, à travers les nécropoles souterraines, les vallées des Boules et des Châteaux, les plateaux de Tuzbair et de Bozzhyra, jusqu'aux points les plus éloignés de la péninsule. Une véritable expédition au cœur du Kazakhstan sauvage.",
+  "it": "Otto giorni dalla costa del Caspio attraverso necropoli sotterranee, valli di sfere e castelli, gli altipiani di Tuzbair e Bozzhyra, fino ai punti più lontani della penisola. Una vera spedizione nel cuore del Kazakistan selvaggio."
+ },
+ "Восьмидневный тур по Мангистау": {
+  "de": "Achttagestour durch Mangystau",
+  "en": "Eight-day tour of Mangystau",
+  "fr": "Circuit de huit jours au Mangystau",
+  "it": "Tour di otto giorni nel Mangystau"
+ },
+ "Восьмидневный тур по Мангистау — TRAVEL KZ12": {
+  "de": "Achttagestour durch Mangystau — TRAVEL KZ12",
+  "en": "Eight-day tour of Mangystau — TRAVEL KZ12",
+  "fr": "Circuit de huit jours au Mangystau — TRAVEL KZ12",
+  "it": "Tour di otto giorni nel Mangystau — TRAVEL KZ12"
+ },
+ "Все туры": {
+  "de": "Alle Touren",
+  "en": "All tours",
+  "fr": "Tous les circuits",
+  "it": "Tutti i tour"
+ },
+ "Входные сборы на маршруте": {
+  "de": "Eintrittsgebühren unterwegs",
+  "en": "Entrance fees along the route",
+  "fr": "Droits d'entrée sur le parcours",
+  "it": "Biglietti d'ingresso lungo il percorso"
+ },
+ "Галерея": {
+  "de": "Galerie",
+  "en": "Gallery",
+  "fr": "Galerie",
+  "it": "Galleria"
+ },
+ "Дальше — Долина Замков Айракты и грандиозные пейзажи плато Тузбаир и Бозжыра. Достаточно времени, чтобы дождаться правильного света и увидеть эти места в рассветных и закатных красках.": {
+  "de": "Weiter geht es zum Tal der Schlösser von Airakty und zu den grandiosen Landschaften der Plateaus Tuzbair und Bozzhyra. Es bleibt genug Zeit, um auf das richtige Licht zu warten und diese Orte in den Farben von Sonnenauf- und -untergang zu sehen.",
+  "en": "Then comes the Valley of Castles at Airakty and the magnificent scenery of the Tuzbair and Bozzhyra plateaus. There is enough time to wait for the right light and see these places in the colours of sunrise and sunset.",
+  "fr": "Vient ensuite la vallée des Châteaux d'Airakty et les paysages grandioses des plateaux de Tuzbair et de Bozzhyra. Le temps ne manque pas pour attendre la bonne lumière et voir ces lieux aux couleurs de l'aube et du couchant.",
+  "it": "Si prosegue verso la Valle dei Castelli di Airakty e gli scenari grandiosi degli altipiani di Tuzbair e Bozzhyra. C'è tempo a sufficienza per attendere la luce giusta e vedere questi luoghi nei colori dell'alba e del tramonto."
+ },
+ "Джип 4×4 с водителем-гидом": {
+  "de": "4×4-Jeep mit Fahrer und Guide",
+  "en": "4×4 jeep with a driver-guide",
+  "fr": "4×4 avec chauffeur-guide",
+  "it": "Jeep 4×4 con autista-guida"
+ },
+ "Дорога до Актау и трансфер до места старта": {
+  "de": "Anreise nach Aktau und Transfer zum Startpunkt",
+  "en": "Travel to Aktau and transfer to the starting point",
+  "fr": "Trajet jusqu'à Aktaou et transfert au point de départ",
+  "it": "Viaggio fino ad Aktau e trasferimento al punto di partenza"
+ },
+ "Жыгылган": {
+  "de": "Zhygylgan",
+  "en": "Zhygylgan",
+  "fr": "Zhygylgan",
+  "it": "Zhygylgan"
+ },
+ "Жыгылган, Шакпак-Ата, Айракты, Тузбаир, Бозжыра": {
+  "de": "Zhygylgan, Shakpak-Ata, Airakty, Tuzbair, Bozzhyra",
+  "en": "Zhygylgan, Shakpak-Ata, Airakty, Tuzbair, Bozzhyra",
+  "fr": "Zhygylgan, Shakpak-Ata, Airakty, Tuzbair, Bozzhyra",
+  "it": "Zhygylgan, Shakpak-Ata, Airakty, Tuzbair, Bozzhyra"
+ },
+ "За машину": {
+  "de": "Pro Fahrzeug",
+  "en": "Per vehicle",
+  "fr": "Par véhicule",
+  "it": "Per veicolo"
+ },
+ "Забронировать": {
+  "de": "Buchen",
+  "en": "Book",
+  "fr": "Réserver",
+  "it": "Prenota"
+ },
+ "Забронировать тур": {
+  "de": "Tour buchen",
+  "en": "Book this tour",
+  "fr": "Réserver ce circuit",
+  "it": "Prenota il tour"
+ },
+ "Завтрак": {
+  "de": "Frühstück",
+  "en": "Breakfast",
+  "fr": "Petit-déjeuner",
+  "it": "Colazione"
+ },
+ "Завтрак первого дня": {
+  "de": "Frühstück am ersten Tag",
+  "en": "Breakfast on the first day",
+  "fr": "Petit-déjeuner du premier jour",
+  "it": "Colazione del primo giorno"
+ },
+ "Загадочные шарообразные конкреции Торыша, зелёные склоны Кокалы, белая гора-легенда Шеркала и фантастическая Долина Замков Айракты. Обед — прямо в степи под открытым небом, в тишине, которую в городе не услышать.": {
+  "de": "Die rätselhaften kugelförmigen Konkretionen von Torysh, die grünen Hänge von Kokala, der sagenumwobene weiße Berg Sherkala und das fantastische Tal der Schlösser von Airakty. Das Mittagessen gibt es mitten in der Steppe unter freiem Himmel, in einer Stille, die man in der Stadt nie hört.",
+  "en": "The mysterious spherical concretions of Torysh, the green slopes of Kokala, the legendary white mountain of Sherkala and the extraordinary Valley of Castles at Airakty. Lunch is served right out in the steppe, under the open sky, in a silence you will never hear in a city.",
+  "fr": "Les mystérieuses concrétions sphériques de Torysh, les pentes verdoyantes de Kokala, la légendaire montagne blanche de Sherkala et la fabuleuse vallée des Châteaux d'Airakty. Le déjeuner se prend en pleine steppe, à ciel ouvert, dans un silence qu'on n'entend jamais en ville.",
+  "it": "Le misteriose concrezioni sferiche di Torysh, i pendii verdi di Kokala, la leggendaria montagna bianca di Sherkala e la straordinaria Valle dei Castelli di Airakty. Il pranzo si consuma in piena steppa, sotto il cielo aperto, in un silenzio che in città non si sente mai."
+ },
+ "Закрыть": {
+  "de": "Schließen",
+  "en": "Close",
+  "fr": "Fermer",
+  "it": "Chiudi"
+ },
+ "Затем Тузбаир и Бозжыра, глубокие каньоны Бокты, полосатые скалы Кызылкупа и белые обрывы Сенека. Все знаковые места Мангистау на одном грандиозном маршруте.": {
+  "de": "Dann Tuzbair und Bozzhyra, die tiefen Canyons von Bokty, die gestreiften Felsen von Kyzylkup und die weißen Steilhänge von Senek. Alle bedeutenden Orte Mangystaus auf einer grandiosen Route.",
+  "en": "Then Tuzbair and Bozzhyra, the deep canyons of Bokty, the striped rocks of Kyzylkup and the white cliffs of Senek. Every landmark of Mangystau on one magnificent route.",
+  "fr": "Puis Tuzbair et Bozzhyra, les profonds canyons de Bokty, les roches rayées de Kyzylkup et les falaises blanches de Senek. Tous les lieux emblématiques du Mangystau sur un seul itinéraire grandiose.",
+  "it": "Poi Tuzbair e Bozzhyra, i profondi canyon di Bokty, le rocce striate di Kyzylkup e le bianche falesie di Senek. Tutti i luoghi simbolo del Mangystau in un unico itinerario grandioso."
+ },
+ "Карынжарык": {
+  "de": "Karynzharyk",
+  "en": "Karynzharyk",
+  "fr": "Karynzharyk",
+  "it": "Karynzharyk"
+ },
+ "Кокала": {
+  "de": "Kokala",
+  "en": "Kokala",
+  "fr": "Kokala",
+  "it": "Kokala"
+ },
+ "Контакты": {
+  "de": "Kontakt",
+  "en": "Contacts",
+  "fr": "Contacts",
+  "it": "Contatti"
+ },
+ "Конфиденциальность": {
+  "de": "Datenschutz",
+  "en": "Privacy",
+  "fr": "Confidentialité",
+  "it": "Privacy"
+ },
+ "Кызылкуп": {
+  "de": "Kyzylkup",
+  "en": "Kyzylkup",
+  "fr": "Kyzylkup",
+  "it": "Kyzylkup"
+ },
+ "Лучшие пейзажи Мангистау за один день: конкреции Торыша, белая гора Шеркала и Долина Замков Айракты. Обед в степи под открытым небом.": {
+  "de": "Die schönsten Landschaften Mangystaus an einem Tag: die Konkretionen von Torysh, der weiße Berg Sherkala und das Tal der Schlösser von Airakty. Mittagessen in der offenen Steppe.",
+  "en": "The finest landscapes of Mangystau in a single day: the concretions of Torysh, the white mountain of Sherkala and the Valley of Castles at Airakty. Lunch in the open steppe.",
+  "fr": "Les plus beaux paysages du Mangystau en une journée : les concrétions de Torysh, la montagne blanche de Sherkala et la vallée des Châteaux d'Airakty. Déjeuner en pleine steppe.",
+  "it": "I paesaggi più belli del Mangystau in un solo giorno: le concrezioni di Torysh, la montagna bianca di Sherkala e la Valle dei Castelli di Airakty. Pranzo nella steppa aperta."
+ },
+ "Лучшие пейзажи Мангистау за один насыщенный день. Загадочные шарообразные конкреции Торыша, белая гора Шеркала и фантастическая Долина Замков Айракты — с обедом прямо в степи под открытым небом.": {
+  "de": "Die schönsten Landschaften Mangystaus an einem erfüllten Tag. Die rätselhaften kugelförmigen Konkretionen von Torysh, der weiße Berg Sherkala und das fantastische Tal der Schlösser von Airakty — mit Mittagessen mitten in der Steppe unter freiem Himmel.",
+  "en": "The finest landscapes of Mangystau in one full day. The mysterious spherical concretions of Torysh, the white mountain of Sherkala and the extraordinary Valley of Castles at Airakty — with lunch right out in the steppe, under the open sky.",
+  "fr": "Les plus beaux paysages du Mangystau en une journée bien remplie. Les mystérieuses concrétions sphériques de Torysh, la montagne blanche de Sherkala et la fabuleuse vallée des Châteaux d'Airakty — avec un déjeuner en pleine steppe, à ciel ouvert.",
+  "it": "I paesaggi più belli del Mangystau in una sola giornata intensa. Le misteriose concrezioni sferiche di Torysh, la montagna bianca di Sherkala e la straordinaria Valle dei Castelli di Airakty — con pranzo in piena steppa, sotto il cielo aperto."
+ },
+ "Любители природы и приключений": {
+  "de": "Natur- und Abenteuerliebhaber",
+  "en": "Nature and adventure lovers",
+  "fr": "Amateurs de nature et d'aventure",
+  "it": "Amanti della natura e dell'avventura"
+ },
+ "Маршрут по точкам": {
+  "de": "Die Route Punkt für Punkt",
+  "en": "The route stop by stop",
+  "fr": "L'itinéraire étape par étape",
+  "it": "L'itinerario tappa per tappa"
+ },
+ "Не включено": {
+  "de": "Nicht inbegriffen",
+  "en": "Not included",
+  "fr": "Non inclus",
+  "it": "Non incluso"
+ },
+ "О маршруте": {
+  "de": "Über die Route",
+  "en": "About the route",
+  "fr": "À propos de l'itinéraire",
+  "it": "Sull'itinerario"
+ },
+ "ОДНОДНЕВНЫЙ ТУР": {
+  "de": "EINTAGESTOUR",
+  "en": "ONE-DAY TOUR",
+  "fr": "CIRCUIT D'UNE JOURNÉE",
+  "it": "TOUR DI UN GIORNO"
+ },
+ "ОДНОДНЕВНЫЙ ТУР — Торыш, Кокала, Шеркала, Айракты": {
+  "de": "EINTAGESTOUR — Torysh, Kokala, Sherkala, Airakty",
+  "en": "ONE-DAY TOUR — Torysh, Kokala, Sherkala, Airakty",
+  "fr": "CIRCUIT D'UNE JOURNÉE — Torysh, Kokala, Sherkala, Airakty",
+  "it": "TOUR DI UN GIORNO — Torysh, Kokala, Sherkala, Airakty"
+ },
+ "Обед в степи под открытым небом": {
+  "de": "Mittagessen in der offenen Steppe unter freiem Himmel",
+  "en": "Lunch in the open steppe, under the sky",
+  "fr": "Déjeuner en pleine steppe, à ciel ouvert",
+  "it": "Pranzo nella steppa aperta, sotto il cielo"
+ },
+ "Обед в степи. Без ночёвки.": {
+  "de": "Mittagessen in der Steppe. Ohne Übernachtung.",
+  "en": "Lunch in the steppe. No overnight stay.",
+  "fr": "Déjeuner dans la steppe. Sans nuitée.",
+  "it": "Pranzo nella steppa. Senza pernottamento."
+ },
+ "Один день — и вы видите всё самое яркое, чем славится Мангистау. Выезжаем из Актау утром и возвращаемся вечером того же дня: ночёвка не нужна, а впечатлений — как от полноценного путешествия.": {
+  "de": "Ein Tag — und Sie sehen alles, wofür Mangystau berühmt ist. Wir fahren morgens in Aktau los und sind am selben Abend zurück: keine Übernachtung nötig, die Eindrücke aber wie von einer ganzen Reise.",
+  "en": "One day, and you see everything Mangystau is famous for. We leave Aktau in the morning and are back the same evening: no overnight stay needed, yet it feels like a full journey.",
+  "fr": "Une journée, et vous voyez tout ce qui fait la renommée du Mangystau. Départ d'Aktaou le matin, retour le soir même : pas besoin de nuitée, et pourtant les impressions d'un vrai voyage.",
+  "it": "Un giorno, e vedete tutto ciò per cui il Mangystau è famoso. Partiamo da Aktau la mattina e torniamo la sera stessa: nessun pernottamento, eppure le emozioni di un viaggio intero."
+ },
+ "Однодневный тур по Мангистау": {
+  "de": "Eintagestour durch Mangystau",
+  "en": "One-day tour of Mangystau",
+  "fr": "Circuit d'une journée au Mangystau",
+  "it": "Tour di un giorno nel Mangystau"
+ },
+ "Однодневный тур по Мангистау — TRAVEL KZ12": {
+  "de": "Eintagestour durch Mangystau — TRAVEL KZ12",
+  "en": "One-day tour of Mangystau — TRAVEL KZ12",
+  "fr": "Circuit d'une journée au Mangystau — TRAVEL KZ12",
+  "it": "Tour di un giorno nel Mangystau — TRAVEL KZ12"
+ },
+ "Острые белые пики Бозжыры на фоне синего неба, бескрайние плато Тузбаира и полосатые красные скалы Кызылкупа. Оптимальный формат, если хочется увидеть главное и при этом не спешить.": {
+  "de": "Die scharfen weißen Spitzen von Bozzhyra vor blauem Himmel, die endlosen Plateaus von Tuzbair und die gestreiften roten Felsen von Kyzylkup. Das ideale Format, wenn Sie das Wichtigste sehen wollen, ohne zu hetzen.",
+  "en": "The sharp white peaks of Bozzhyra against a blue sky, the endless plateaus of Tuzbair and the striped red rocks of Kyzylkup. The ideal format if you want to see the highlights without rushing.",
+  "fr": "Les pics blancs acérés de Bozzhyra sur fond de ciel bleu, les plateaux infinis de Tuzbair et les roches rouges rayées de Kyzylkup. Le format idéal pour voir l'essentiel sans se presser.",
+  "it": "Le aguzze cime bianche di Bozzhyra contro il cielo azzurro, gli sconfinati altipiani di Tuzbair e le rocce rosse striate di Kyzylkup. Il formato ideale per vedere l'essenziale senza fretta."
+ },
+ "От побережья Каспия до самых отдалённых уголков полуострова": {
+  "de": "Von der Kaspischen Küste bis in die entlegensten Winkel der Halbinsel",
+  "en": "From the Caspian shore to the remotest corners of the peninsula",
+  "fr": "De la côte caspienne aux recoins les plus reculés de la péninsule",
+  "it": "Dalla costa del Caspio agli angoli più remoti della penisola"
+ },
+ "Отзывы": {
+  "de": "Bewertungen",
+  "en": "Reviews",
+  "fr": "Avis",
+  "it": "Recensioni"
+ },
+ "ПЯТИДНЕВНЫЙ ТУР": {
+  "de": "FÜNFTAGESTOUR",
+  "en": "FIVE-DAY TOUR",
+  "fr": "CIRCUIT DE CINQ JOURS",
+  "it": "TOUR DI CINQUE GIORNI"
+ },
+ "ПЯТИДНЕВНЫЙ ТУР — Жыгылган, Шакпак-Ата, Айракты, Тузбаир, Бозжыра": {
+  "de": "FÜNFTAGESTOUR — Zhygylgan, Shakpak-Ata, Airakty, Tuzbair, Bozzhyra",
+  "en": "FIVE-DAY TOUR — Zhygylgan, Shakpak-Ata, Airakty, Tuzbair, Bozzhyra",
+  "fr": "CIRCUIT DE CINQ JOURS — Zhygylgan, Shakpak-Ata, Airakty, Tuzbair, Bozzhyra",
+  "it": "TOUR DI CINQUE GIORNI — Zhygylgan, Shakpak-Ata, Airakty, Tuzbair, Bozzhyra"
+ },
+ "Питание по программе": {
+  "de": "Verpflegung laut Programm",
+  "en": "Meals as per the programme",
+  "fr": "Repas selon le programme",
+  "it": "Pasti secondo il programma"
+ },
+ "Полное погружение в Мангистау за семь дней. Султан Эпе, белые скалы Сенека, глубокие каньоны Бокты — все знаковые места на одном грандиозном маршруте от побережья до самых отдалённых уголков полуострова.": {
+  "de": "Vollständiges Eintauchen in Mangystau in sieben Tagen. Sultan Epe, die weißen Felsen von Senek, die tiefen Canyons von Bokty — alle bedeutenden Orte auf einer grandiosen Route, von der Küste bis in die entlegensten Winkel der Halbinsel.",
+  "en": "A complete immersion in Mangystau over seven days. Sultan Epe, the white rocks of Senek, the deep canyons of Bokty — every landmark on one magnificent route, from the coast to the remotest corners of the peninsula.",
+  "fr": "Une immersion complète dans le Mangystau en sept jours. Sultan Epe, les roches blanches de Senek, les profonds canyons de Bokty — tous les lieux emblématiques sur un seul itinéraire grandiose, de la côte aux recoins les plus reculés de la péninsule.",
+  "it": "Un'immersione completa nel Mangystau in sette giorni. Sultan Epe, le rocce bianche di Senek, i profondi canyon di Bokty — tutti i luoghi simbolo in un unico itinerario grandioso, dalla costa agli angoli più remoti della penisola."
+ },
+ "Предыдущее фото": {
+  "de": "Vorheriges Foto",
+  "en": "Previous photo",
+  "fr": "Photo précédente",
+  "it": "Foto precedente"
+ },
+ "Проживание на маршруте": {
+  "de": "Unterkunft unterwegs",
+  "en": "Accommodation along the route",
+  "fr": "Hébergement sur le parcours",
+  "it": "Alloggio lungo il percorso"
+ },
+ "Просмотр фотографии": {
+  "de": "Fotoansicht",
+  "en": "Photo viewer",
+  "fr": "Visionneuse de photos",
+  "it": "Visualizzatore di foto"
+ },
+ "Пятидневный тур по Мангистау": {
+  "de": "Fünftagestour durch Mangystau",
+  "en": "Five-day tour of Mangystau",
+  "fr": "Circuit de cinq jours au Mangystau",
+  "it": "Tour di cinque giorni nel Mangystau"
+ },
+ "Пятидневный тур по Мангистау — TRAVEL KZ12": {
+  "de": "Fünftagestour durch Mangystau — TRAVEL KZ12",
+  "en": "Five-day tour of Mangystau — TRAVEL KZ12",
+  "fr": "Circuit de cinq jours au Mangystau — TRAVEL KZ12",
+  "it": "Tour di cinque giorni nel Mangystau — TRAVEL KZ12"
+ },
+ "Пять дней по мистическим местам полуострова: впадина Жыгылган, некрополь Шакпак-Ата, плато Тузбаир и Бозжыра.": {
+  "de": "Fünf Tage durch die mystischen Orte der Halbinsel: die Senke Zhygylgan, die Nekropole Shakpak-Ata, die Plateaus Tuzbair und Bozzhyra.",
+  "en": "Five days through the mystical places of the peninsula: the Zhygylgan depression, the Shakpak-Ata necropolis, the Tuzbair and Bozzhyra plateaus.",
+  "fr": "Cinq jours à travers les lieux mystiques de la péninsule : la dépression de Zhygylgan, la nécropole de Shakpak-Ata, les plateaux de Tuzbair et de Bozzhyra.",
+  "it": "Cinque giorni attraverso i luoghi mistici della penisola: la depressione di Zhygylgan, la necropoli di Shakpak-Ata, gli altipiani di Tuzbair e Bozzhyra."
+ },
+ "Пять дней по самым мистическим и живописным местам полуострова. Загадочная впадина Жыгылган, древний подземный некрополь Шакпак-Ата и грандиозные пейзажи плато Тузбаир и Бозжыра.": {
+  "de": "Fünf Tage durch die mystischsten und malerischsten Orte der Halbinsel. Die rätselhafte Senke Zhygylgan, die alte unterirdische Nekropole Shakpak-Ata und die grandiosen Landschaften der Plateaus Tuzbair und Bozzhyra.",
+  "en": "Five days through the most mystical and scenic places on the peninsula. The enigmatic Zhygylgan depression, the ancient underground necropolis of Shakpak-Ata and the magnificent scenery of the Tuzbair and Bozzhyra plateaus.",
+  "fr": "Cinq jours à travers les lieux les plus mystiques et les plus pittoresques de la péninsule. L'énigmatique dépression de Zhygylgan, l'ancienne nécropole souterraine de Shakpak-Ata et les paysages grandioses des plateaux de Tuzbair et de Bozzhyra.",
+  "it": "Cinque giorni attraverso i luoghi più mistici e suggestivi della penisola. L'enigmatica depressione di Zhygylgan, l'antica necropoli sotterranea di Shakpak-Ata e gli scenari grandiosi degli altipiani di Tuzbair e Bozzhyra."
+ },
+ "Пять дней по самым мистическим местам Мангистау. Загадочная впадина Жыгылган — «упавшая земля», где в одно мгновение обрушился целый участок плато. Древний подземный некрополь Шакпак-Ата, высеченный прямо в скале.": {
+  "de": "Fünf Tage durch die mystischsten Orte Mangystaus. Die rätselhafte Senke Zhygylgan — das „gefallene Land“, wo ein ganzer Abschnitt des Plateaus in einem Augenblick einstürzte. Die alte unterirdische Nekropole Shakpak-Ata, direkt in den Fels gehauen.",
+  "en": "Five days through the most mystical places of Mangystau. The enigmatic Zhygylgan depression — the “fallen land”, where an entire section of the plateau collapsed in a single moment. The ancient underground necropolis of Shakpak-Ata, carved straight into the rock.",
+  "fr": "Cinq jours à travers les lieux les plus mystiques du Mangystau. L'énigmatique dépression de Zhygylgan — la « terre tombée », où tout un pan du plateau s'est effondré en un instant. L'ancienne nécropole souterraine de Shakpak-Ata, taillée à même la roche.",
+  "it": "Cinque giorni attraverso i luoghi più mistici del Mangystau. L'enigmatica depressione di Zhygylgan — la «terra caduta», dove un intero tratto di altopiano è crollato in un istante. L'antica necropoli sotterranea di Shakpak-Ata, scavata nella roccia viva."
+ },
+ "Рюкзак со сменной одеждой — один на человека": {
+  "de": "Ein Rucksack mit Wechselkleidung — einer pro Person",
+  "en": "A backpack with a change of clothes — one per person",
+  "fr": "Un sac à dos avec des vêtements de rechange — un par personne",
+  "it": "Uno zaino con un cambio di vestiti — uno a persona"
+ },
+ "С человека": {
+  "de": "Pro Person",
+  "en": "Per person",
+  "fr": "Par personne",
+  "it": "A persona"
+ },
+ "СЕМИДНЕВНЫЙ ТУР": {
+  "de": "SIEBENTAGESTOUR",
+  "en": "SEVEN-DAY TOUR",
+  "fr": "CIRCUIT DE SEPT JOURS",
+  "it": "TOUR DI SETTE GIORNI"
+ },
+ "СЕМИДНЕВНЫЙ ТУР — Жыгылган, Султан Упе, Шакпак-Ата, Шеркала, Тузбаир, Бозжыра, Бокты, Сенек": {
+  "de": "SIEBENTAGESTOUR — Zhygylgan, Sultan Epe, Shakpak-Ata, Sherkala, Tuzbair, Bozzhyra, Bokty, Senek",
+  "en": "SEVEN-DAY TOUR — Zhygylgan, Sultan Epe, Shakpak-Ata, Sherkala, Tuzbair, Bozzhyra, Bokty, Senek",
+  "fr": "CIRCUIT DE SEPT JOURS — Zhygylgan, Sultan Epe, Shakpak-Ata, Sherkala, Tuzbair, Bozzhyra, Bokty, Senek",
+  "it": "TOUR DI SETTE GIORNI — Zhygylgan, Sultan Epe, Shakpak-Ata, Sherkala, Tuzbair, Bozzhyra, Bokty, Senek"
+ },
+ "Семидневный тур по Мангистау": {
+  "de": "Siebentagestour durch Mangystau",
+  "en": "Seven-day tour of Mangystau",
+  "fr": "Circuit de sept jours au Mangystau",
+  "it": "Tour di sette giorni nel Mangystau"
+ },
+ "Семидневный тур по Мангистау — TRAVEL KZ12": {
+  "de": "Siebentagestour durch Mangystau — TRAVEL KZ12",
+  "en": "Seven-day tour of Mangystau — TRAVEL KZ12",
+  "fr": "Circuit de sept jours au Mangystau — TRAVEL KZ12",
+  "it": "Tour di sette giorni nel Mangystau — TRAVEL KZ12"
+ },
+ "Семь дней в Мангистау: Султан Эпе, белые скалы Сенека, каньоны Бокты — знаковые места от побережья до отдалённых уголков.": {
+  "de": "Sieben Tage in Mangystau: Sultan Epe, die weißen Felsen von Senek, die Canyons von Bokty — bedeutende Orte von der Küste bis in entlegene Winkel.",
+  "en": "Seven days in Mangystau: Sultan Epe, the white rocks of Senek, the canyons of Bokty — landmarks from the coast to the remotest corners.",
+  "fr": "Sept jours au Mangystau : Sultan Epe, les roches blanches de Senek, les canyons de Bokty — des lieux emblématiques de la côte aux recoins les plus reculés.",
+  "it": "Sette giorni nel Mangystau: Sultan Epe, le rocce bianche di Senek, i canyon di Bokty — luoghi simbolo dalla costa agli angoli più remoti."
+ },
+ "Семь дней — и полуостров открывается полностью: от побережья Каспия до самых отдалённых уголков степи. Жыгылган, святилище Султан Эпе, подземный некрополь Шакпак-Ата, Торыш, Кокала, Шеркала и Айракты.": {
+  "de": "Sieben Tage — und die Halbinsel öffnet sich ganz: von der Kaspischen Küste bis in die entlegensten Winkel der Steppe. Zhygylgan, das Heiligtum Sultan Epe, die unterirdische Nekropole Shakpak-Ata, Torysh, Kokala, Sherkala und Airakty.",
+  "en": "Seven days, and the peninsula opens up completely: from the Caspian shore to the remotest corners of the steppe. Zhygylgan, the Sultan Epe shrine, the underground necropolis of Shakpak-Ata, Torysh, Kokala, Sherkala and Airakty.",
+  "fr": "Sept jours, et la péninsule se dévoile entièrement : de la côte caspienne aux recoins les plus reculés de la steppe. Zhygylgan, le sanctuaire de Sultan Epe, la nécropole souterraine de Shakpak-Ata, Torysh, Kokala, Sherkala et Airakty.",
+  "it": "Sette giorni, e la penisola si apre per intero: dalla costa del Caspio agli angoli più remoti della steppa. Zhygylgan, il santuario di Sultan Epe, la necropoli sotterranea di Shakpak-Ata, Torysh, Kokala, Sherkala e Airakty."
+ },
+ "Сенек": {
+  "de": "Senek",
+  "en": "Senek",
+  "fr": "Senek",
+  "it": "Senek"
+ },
+ "Следующее фото": {
+  "de": "Nächstes Foto",
+  "en": "Next photo",
+  "fr": "Photo suivante",
+  "it": "Foto successiva"
+ },
+ "Средства личной гигиены": {
+  "de": "Körperpflegeartikel",
+  "en": "Personal toiletries",
+  "fr": "Articles de toilette",
+  "it": "Articoli da toeletta"
+ },
+ "Стоимость тура": {
+  "de": "Tourpreis",
+  "en": "Tour price",
+  "fr": "Prix du circuit",
+  "it": "Prezzo del tour"
+ },
+ "Султан Упе": {
+  "de": "Sultan Epe",
+  "en": "Sultan Epe",
+  "fr": "Sultan Epe",
+  "it": "Sultan Epe"
+ },
+ "Султан-Эпе": {
+  "de": "Sultan Epe",
+  "en": "Sultan Epe",
+  "fr": "Sultan Epe",
+  "it": "Sultan Epe"
+ },
+ "ТРЕХДНЕВНЫЙ ТУР": {
+  "de": "DREITAGESTOUR",
+  "en": "THREE-DAY TOUR",
+  "fr": "CIRCUIT DE TROIS JOURS",
+  "it": "TOUR DI TRE GIORNI"
+ },
+ "ТРЕХДНЕВНЫЙ ТУР — Торыш, Кокала, Шеркала, Айракты, Тузбаир, Бозжыра, Кызылкуп": {
+  "de": "DREITAGESTOUR — Torysh, Kokala, Sherkala, Airakty, Tuzbair, Bozzhyra, Kyzylkup",
+  "en": "THREE-DAY TOUR — Torysh, Kokala, Sherkala, Airakty, Tuzbair, Bozzhyra, Kyzylkup",
+  "fr": "CIRCUIT DE TROIS JOURS — Torysh, Kokala, Sherkala, Airakty, Tuzbair, Bozzhyra, Kyzylkup",
+  "it": "TOUR DI TRE GIORNI — Torysh, Kokala, Sherkala, Airakty, Tuzbair, Bozzhyra, Kyzylkup"
+ },
+ "Торыш (Долина Шаров)": {
+  "de": "Torysh (Tal der Kugeln)",
+  "en": "Torysh (Valley of Balls)",
+  "fr": "Torysh (vallée des Boules)",
+  "it": "Torysh (Valle delle Sfere)"
+ },
+ "Торыш — Долина Шаров": {
+  "de": "Torysh — Tal der Kugeln",
+  "en": "Torysh — Valley of Balls",
+  "fr": "Torysh — vallée des Boules",
+  "it": "Torysh — Valle delle Sfere"
+ },
+ "Торыш, Кокала, Шеркала, Айракты — без ночёвки": {
+  "de": "Torysh, Kokala, Sherkala, Airakty — ohne Übernachtung",
+  "en": "Torysh, Kokala, Sherkala, Airakty — no overnight stay",
+  "fr": "Torysh, Kokala, Sherkala, Airakty — sans nuitée",
+  "it": "Torysh, Kokala, Sherkala, Airakty — senza pernottamento"
+ },
+ "Торыш, Шеркала, Айракты, Тузбаир, Бозжыра, Кызылкуп": {
+  "de": "Torysh, Sherkala, Airakty, Tuzbair, Bozzhyra, Kyzylkup",
+  "en": "Torysh, Sherkala, Airakty, Tuzbair, Bozzhyra, Kyzylkup",
+  "fr": "Torysh, Sherkala, Airakty, Tuzbair, Bozzhyra, Kyzylkup",
+  "it": "Torysh, Sherkala, Airakty, Tuzbair, Bozzhyra, Kyzylkup"
+ },
+ "Трехдневный тур по Мангистау": {
+  "de": "Dreitagestour durch Mangystau",
+  "en": "Three-day tour of Mangystau",
+  "fr": "Circuit de trois jours au Mangystau",
+  "it": "Tour di tre giorni nel Mangystau"
+ },
+ "Трехдневный тур по Мангистау — TRAVEL KZ12": {
+  "de": "Dreitagestour durch Mangystau — TRAVEL KZ12",
+  "en": "Three-day tour of Mangystau — TRAVEL KZ12",
+  "fr": "Circuit de trois jours au Mangystau — TRAVEL KZ12",
+  "it": "Tour di tre giorni nel Mangystau — TRAVEL KZ12"
+ },
+ "Три дня в самых фотогеничных местах Мангистау: белые пики Бозжыры, бескрайние плато Тузбаира и красные скалы Кызылкупа.": {
+  "de": "Drei Tage an den fotogensten Orten Mangystaus: die weißen Spitzen von Bozzhyra, die endlosen Plateaus von Tuzbair und die roten Felsen von Kyzylkup.",
+  "en": "Three days in the most photogenic places of Mangystau: the white peaks of Bozzhyra, the endless plateaus of Tuzbair and the red rocks of Kyzylkup.",
+  "fr": "Trois jours dans les lieux les plus photogéniques du Mangystau : les pics blancs de Bozzhyra, les plateaux infinis de Tuzbair et les roches rouges de Kyzylkup.",
+  "it": "Tre giorni nei luoghi più fotogenici del Mangystau: le cime bianche di Bozzhyra, gli sconfinati altipiani di Tuzbair e le rocce rosse di Kyzylkup."
+ },
+ "Три дня по самым фотогеничным местам полуострова. Маршрут начинается с классики — Торыш, Кокала, Шеркала и Долина Замков Айракты, — а дальше уходит глубже в степь, туда, где обычный транспорт уже не проходит.": {
+  "de": "Drei Tage durch die fotogensten Orte der Halbinsel. Die Route beginnt mit den Klassikern — Torysh, Kokala, Sherkala und das Tal der Schlösser von Airakty — und führt dann tiefer in die Steppe, dorthin, wo normale Fahrzeuge nicht mehr durchkommen.",
+  "en": "Three days through the most photogenic places on the peninsula. The route starts with the classics — Torysh, Kokala, Sherkala and the Valley of Castles at Airakty — and then heads deeper into the steppe, where ordinary vehicles can no longer go.",
+  "fr": "Trois jours à travers les lieux les plus photogéniques de la péninsule. L'itinéraire commence par les classiques — Torysh, Kokala, Sherkala et la vallée des Châteaux d'Airakty — puis s'enfonce dans la steppe, là où les véhicules ordinaires ne passent plus.",
+  "it": "Tre giorni attraverso i luoghi più fotogenici della penisola. L'itinerario inizia con i classici — Torysh, Kokala, Sherkala e la Valle dei Castelli di Airakty — e poi si addentra nella steppa, dove i mezzi normali non passano più."
+ },
+ "Трёхдневное погружение в самые фотогеничные места Мангистау. Острые белые пики Бозжыры на фоне синего неба, бескрайние плато Тузбаира и красные скалы Кызылкупа — незабываемый опыт для искателей приключений.": {
+  "de": "Drei Tage Eintauchen in die fotogensten Orte Mangystaus. Die scharfen weißen Spitzen von Bozzhyra vor blauem Himmel, die endlosen Plateaus von Tuzbair und die roten Felsen von Kyzylkup — ein unvergessliches Erlebnis für Abenteurer.",
+  "en": "A three-day immersion in the most photogenic places of Mangystau. The sharp white peaks of Bozzhyra against a blue sky, the endless plateaus of Tuzbair and the red rocks of Kyzylkup — an unforgettable experience for adventure seekers.",
+  "fr": "Trois jours d'immersion dans les lieux les plus photogéniques du Mangystau. Les pics blancs acérés de Bozzhyra sur fond de ciel bleu, les plateaux infinis de Tuzbair et les roches rouges de Kyzylkup — une expérience inoubliable pour les amateurs d'aventure.",
+  "it": "Tre giorni di immersione nei luoghi più fotogenici del Mangystau. Le aguzze cime bianche di Bozzhyra contro il cielo azzurro, gli sconfinati altipiani di Tuzbair e le rocce rosse di Kyzylkup — un'esperienza indimenticabile per chi cerca l'avventura."
+ },
+ "Трёхдневный тур по Мангистау": {
+  "de": "Dreitagestour durch Mangystau",
+  "en": "Three-day tour of Mangystau",
+  "fr": "Circuit de trois jours au Mangystau",
+  "it": "Tour di tre giorni nel Mangystau"
+ },
+ "Тузбаир": {
+  "de": "Tuzbair",
+  "en": "Tuzbair",
+  "fr": "Tuzbair",
+  "it": "Tuzbair"
+ },
+ "Тур 01 · 1 день": {
+  "de": "Tour 01 · 1 Tag",
+  "en": "Tour 01 · 1 day",
+  "fr": "Circuit 01 · 1 jour",
+  "it": "Tour 01 · 1 giorno"
+ },
+ "Тур 02 · 3 дня": {
+  "de": "Tour 02 · 3 Tage",
+  "en": "Tour 02 · 3 days",
+  "fr": "Circuit 02 · 3 jours",
+  "it": "Tour 02 · 3 giorni"
+ },
+ "Тур 03 · 5 дней": {
+  "de": "Tour 03 · 5 Tage",
+  "en": "Tour 03 · 5 days",
+  "fr": "Circuit 03 · 5 jours",
+  "it": "Tour 03 · 5 giorni"
+ },
+ "Тур 04 · 7 дней": {
+  "de": "Tour 04 · 7 Tage",
+  "en": "Tour 04 · 7 days",
+  "fr": "Circuit 04 · 7 jours",
+  "it": "Tour 04 · 7 giorni"
+ },
+ "Тур 05 · 8 дней": {
+  "de": "Tour 05 · 8 Tage",
+  "en": "Tour 05 · 8 days",
+  "fr": "Circuit 05 · 8 jours",
+  "it": "Tour 05 · 8 giorni"
+ },
+ "Тур по Мангистау на 1 день — Шеркала, Торыш | TRAVEL KZ12": {
+  "de": "Eintagestour durch Mangystau — Sherkala, Torysh | TRAVEL KZ12",
+  "en": "One-day tour of Mangystau — Sherkala, Torysh | TRAVEL KZ12",
+  "fr": "Circuit d'une journée au Mangystau — Sherkala, Torysh | TRAVEL KZ12",
+  "it": "Tour di un giorno nel Mangystau — Sherkala, Torysh | TRAVEL KZ12"
+ },
+ "Тур по Мангистау на 3 дня — Бозжыра, Тузбаир | TRAVEL KZ12": {
+  "de": "Dreitagestour durch Mangystau — Bozzhyra, Tuzbair | TRAVEL KZ12",
+  "en": "Three-day tour of Mangystau — Bozzhyra, Tuzbair | TRAVEL KZ12",
+  "fr": "Circuit de trois jours au Mangystau — Bozzhyra, Tuzbair | TRAVEL KZ12",
+  "it": "Tour di tre giorni nel Mangystau — Bozzhyra, Tuzbair | TRAVEL KZ12"
+ },
+ "Тур по Мангистау на 5 дней — Жыгылган, Бозжыра | TRAVEL KZ12": {
+  "de": "Fünftagestour durch Mangystau — Zhygylgan, Bozzhyra | TRAVEL KZ12",
+  "en": "Five-day tour of Mangystau — Zhygylgan, Bozzhyra | TRAVEL KZ12",
+  "fr": "Circuit de cinq jours au Mangystau — Zhygylgan, Bozzhyra | TRAVEL KZ12",
+  "it": "Tour di cinque giorni nel Mangystau — Zhygylgan, Bozzhyra | TRAVEL KZ12"
+ },
+ "Тур по Мангистау на 7 дней — Сенек, Бокты | TRAVEL KZ12": {
+  "de": "Siebentagestour durch Mangystau — Senek, Bokty | TRAVEL KZ12",
+  "en": "Seven-day tour of Mangystau — Senek, Bokty | TRAVEL KZ12",
+  "fr": "Circuit de sept jours au Mangystau — Senek, Bokty | TRAVEL KZ12",
+  "it": "Tour di sette giorni nel Mangystau — Senek, Bokty | TRAVEL KZ12"
+ },
+ "Тур по Мангистау на 8 дней — Карынжарык | TRAVEL KZ12": {
+  "de": "Achttagestour durch Mangystau — Karynzharyk | TRAVEL KZ12",
+  "en": "Eight-day tour of Mangystau — Karynzharyk | TRAVEL KZ12",
+  "fr": "Circuit de huit jours au Mangystau — Karynzharyk | TRAVEL KZ12",
+  "it": "Tour di otto giorni nel Mangystau — Karynzharyk | TRAVEL KZ12"
+ },
+ "Ужин в день отъезда": {
+  "de": "Abendessen am Abreisetag",
+  "en": "Dinner on the departure day",
+  "fr": "Dîner le jour du départ",
+  "it": "Cena il giorno della partenza"
+ },
+ "Условия бронирования": {
+  "de": "Buchungsbedingungen",
+  "en": "Booking terms",
+  "fr": "Conditions de réservation",
+  "it": "Condizioni di prenotazione"
+ },
+ "Флагманский маршрут с впадиной Карынжарык": {
+  "de": "Die Flaggschiff-Route mit der Senke Karynzharyk",
+  "en": "The flagship route, with the Karynzharyk depression",
+  "fr": "L'itinéraire phare, avec la dépression de Karynzharyk",
+  "it": "L'itinerario di punta, con la depressione di Karynzharyk"
+ },
+ "Флагманский тур для тех, кто хочет увидеть абсолютно всё. Ко всем точкам семидневного маршрута добавляется знаменитая впадина Карынжарык — одна из крупнейших на планете.": {
+  "de": "Die Flaggschiff-Tour für alle, die wirklich alles sehen wollen. Zu allen Stationen der siebentägigen Route kommt die berühmte Senke Karynzharyk hinzu — eine der größten der Welt.",
+  "en": "The flagship tour for those who want to see absolutely everything. To every stop of the seven-day route is added the famous Karynzharyk depression — one of the largest on the planet.",
+  "fr": "Le circuit phare pour qui veut absolument tout voir. À toutes les étapes de l'itinéraire de sept jours s'ajoute la célèbre dépression de Karynzharyk — l'une des plus vastes de la planète.",
+  "it": "Il tour di punta per chi vuole vedere assolutamente tutto. A tutte le tappe dell'itinerario di sette giorni si aggiunge la celebre depressione di Karynzharyk — una delle più grandi del pianeta."
+ },
+ "Флагманский тур для тех, кто хочет увидеть абсолютно всё. Ко всем точкам семидневного маршрута добавляется знаменитая впадина Карынжарык — одна из крупнейших на планете. Настоящая экспедиция в сердце дикого Казахстана.": {
+  "de": "Die Flaggschiff-Tour für alle, die wirklich alles sehen wollen. Zu allen Stationen der siebentägigen Route kommt die berühmte Senke Karynzharyk hinzu — eine der größten der Welt. Eine echte Expedition ins Herz des wilden Kasachstan.",
+  "en": "The flagship tour for those who want to see absolutely everything. To every stop of the seven-day route is added the famous Karynzharyk depression — one of the largest on the planet. A true expedition into the heart of wild Kazakhstan.",
+  "fr": "Le circuit phare pour qui veut absolument tout voir. À toutes les étapes de l'itinéraire de sept jours s'ajoute la célèbre dépression de Karynzharyk — l'une des plus vastes de la planète. Une véritable expédition au cœur du Kazakhstan sauvage.",
+  "it": "Il tour di punta per chi vuole vedere assolutamente tutto. A tutte le tappe dell'itinerario di sette giorni si aggiunge la celebre depressione di Karynzharyk — una delle più grandi del pianeta. Una vera spedizione nel cuore del Kazakistan selvaggio."
+ },
+ "Флагманский тур: все точки семидневного маршрута плюс впадина Карынжарык, одна из крупнейших на планете. Экспедиция в дикий Казахстан.": {
+  "de": "Die Flaggschiff-Tour: alle Stationen der siebentägigen Route plus die Senke Karynzharyk, eine der größten der Welt. Eine Expedition ins wilde Kasachstan.",
+  "en": "The flagship tour: every stop of the seven-day route plus the Karynzharyk depression, one of the largest on the planet. An expedition into wild Kazakhstan.",
+  "fr": "Le circuit phare : toutes les étapes de l'itinéraire de sept jours plus la dépression de Karynzharyk, l'une des plus vastes de la planète. Une expédition dans le Kazakhstan sauvage.",
+  "it": "Il tour di punta: tutte le tappe dell'itinerario di sette giorni più la depressione di Karynzharyk, una delle più grandi del pianeta. Una spedizione nel Kazakistan selvaggio."
+ },
+ "Фото 1": {
+  "de": "Foto 1",
+  "en": "Photo 1",
+  "fr": "Photo 1",
+  "it": "Foto 1"
+ },
+ "Фото 10": {
+  "de": "Foto 10",
+  "en": "Photo 10",
+  "fr": "Photo 10",
+  "it": "Foto 10"
+ },
+ "Фото 11": {
+  "de": "Foto 11",
+  "en": "Photo 11",
+  "fr": "Photo 11",
+  "it": "Foto 11"
+ },
+ "Фото 12": {
+  "de": "Foto 12",
+  "en": "Photo 12",
+  "fr": "Photo 12",
+  "it": "Foto 12"
+ },
+ "Фото 13": {
+  "de": "Foto 13",
+  "en": "Photo 13",
+  "fr": "Photo 13",
+  "it": "Foto 13"
+ },
+ "Фото 2": {
+  "de": "Foto 2",
+  "en": "Photo 2",
+  "fr": "Photo 2",
+  "it": "Foto 2"
+ },
+ "Фото 3": {
+  "de": "Foto 3",
+  "en": "Photo 3",
+  "fr": "Photo 3",
+  "it": "Foto 3"
+ },
+ "Фото 4": {
+  "de": "Foto 4",
+  "en": "Photo 4",
+  "fr": "Photo 4",
+  "it": "Foto 4"
+ },
+ "Фото 5": {
+  "de": "Foto 5",
+  "en": "Photo 5",
+  "fr": "Photo 5",
+  "it": "Foto 5"
+ },
+ "Фото 6": {
+  "de": "Foto 6",
+  "en": "Photo 6",
+  "fr": "Photo 6",
+  "it": "Foto 6"
+ },
+ "Фото 7": {
+  "de": "Foto 7",
+  "en": "Photo 7",
+  "fr": "Photo 7",
+  "it": "Foto 7"
+ },
+ "Фото 8": {
+  "de": "Foto 8",
+  "en": "Photo 8",
+  "fr": "Photo 8",
+  "it": "Foto 8"
+ },
+ "Фото 9": {
+  "de": "Foto 9",
+  "en": "Photo 9",
+  "fr": "Photo 9",
+  "it": "Foto 9"
+ },
+ "Фото тура": {
+  "de": "Tourfoto",
+  "en": "Tour photo",
+  "fr": "Photo du circuit",
+  "it": "Foto del tour"
+ },
+ "Фотографии маршрута": {
+  "de": "Fotos von der Route",
+  "en": "Photos from the route",
+  "fr": "Photos de l'itinéraire",
+  "it": "Foto dell'itinerario"
+ },
+ "Цены ориентировочные — уточняйте актуальную стоимость при бронировании.": {
+  "de": "Die Preise sind Richtwerte — bitte erfragen Sie den aktuellen Preis bei der Buchung.",
+  "en": "Prices are indicative — please confirm the current price when booking.",
+  "fr": "Les prix sont indicatifs — merci de confirmer le tarif en vigueur lors de la réservation.",
+  "it": "I prezzi sono indicativi — verificate il prezzo attuale al momento della prenotazione."
+ },
+ "Что взять с собой": {
+  "de": "Was Sie mitnehmen sollten",
+  "en": "What to bring",
+  "fr": "Que prendre avec soi",
+  "it": "Cosa portare"
+ },
+ "Шакпак-Ата": {
+  "de": "Shakpak-Ata",
+  "en": "Shakpak-Ata",
+  "fr": "Shakpak-Ata",
+  "it": "Shakpak-Ata"
+ },
+ "Шакпак-Ата — внутри": {
+  "de": "Shakpak-Ata — von innen",
+  "en": "Shakpak-Ata — inside",
+  "fr": "Shakpak-Ata — à l'intérieur",
+  "it": "Shakpak-Ata — all'interno"
+ },
+ "Шеркала": {
+  "de": "Sherkala",
+  "en": "Sherkala",
+  "fr": "Sherkala",
+  "it": "Sherkala"
+ }
+}
