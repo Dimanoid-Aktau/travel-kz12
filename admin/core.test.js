@@ -1,0 +1,78 @@
+/* Проверка ядра на настоящем index.html: node admin/core.test.js
+   Ничего не записывает на диск — работает с текстом в памяти. */
+const { readFileSync } = require('node:fs');
+const assert = require('node:assert');
+const c = require('./core.js');
+
+const html = readFileSync('index.html', 'utf8');
+let n = 0;
+const ok = (name, fn) => { fn(); console.log('  ок —', name); n++; };
+
+ok('поля находятся и разложены по разделам', () => {
+  const f = c.extractFields(html);
+  assert.ok(f.length > 100, 'полей слишком мало: ' + f.length);
+  const noSection = f.filter(x => x.section === 'Прочее');
+  assert.deepStrictEqual(noSection.map(x => x.key), [], 'ключи без раздела');
+  assert.ok(f.some(x => x.rich), 'поля с разметкой не распознаны');
+});
+
+ok('запись того же значения не меняет файл ни на байт', () => {
+  let out = html;
+  for (const f of c.extractFields(html)) out = c.setField(out, f.key, f.html);
+  assert.strictEqual(out, html, 'файл изменился при записи прежних значений');
+});
+
+ok('правка расходится по всем местам одного ключа', () => {
+  const out = c.setField(html, 'tour.more', 'ТЕСТ');
+  assert.strictEqual((out.match(/>ТЕСТ</g) || []).length, 5, 'ожидалось 5 кнопок');
+  assert.strictEqual(out.includes('>Подробно<'), false);
+});
+
+ok('несуществующее поле — явная ошибка, а не тихая порча', () => {
+  assert.throws(() => c.setField(html, 'нет.такого', 'x'), /не найдено/);
+});
+
+ok('цены читаются и пишутся', () => {
+  const p = c.extractPrices(html);
+  assert.strictEqual(p.length, 10, 'ожидалось 10 цен, найдено ' + p.length);
+  assert.strictEqual(p.filter(x => x.kind === 'за человека').length, 5);
+  assert.strictEqual(p.filter(x => x.kind === 'за машину').length, 5);
+  let out = html;
+  p.forEach(x => { out = c.setPrice(out, x.id, x.value); });
+  assert.strictEqual(out, html, 'файл изменился при записи прежних цен');
+  assert.ok(c.setPrice(html, '0:0', '999 €').includes('>999 €<'));
+  assert.ok(c.setPrice(html, '1:4', '888 €').includes('<b>888 €</b>'));
+  assert.throws(() => c.setPrice(html, '0:9', 'x'), /не найдена/);
+});
+
+ok('словарь переводов переживает разбор и обратную сборку', () => {
+  const T = c.readDict(html);
+  assert.deepStrictEqual(Object.keys(T).sort(), ['de', 'en', 'fr', 'it']);
+  const back = c.readDict(c.writeDict(html, T));
+  assert.deepStrictEqual(back, T, 'словарь исказился');
+});
+
+ok('правка перевода меняет только свой ключ', () => {
+  const T = c.readDict(html);
+  const before = T.en['hero.book'];
+  T.en['hero.book'] = 'Book it';
+  const T2 = c.readDict(c.writeDict(html, T));
+  assert.strictEqual(T2.en['hero.book'], 'Book it');
+  assert.strictEqual(T2.de['hero.book'], c.readDict(html).de['hero.book'], 'задет другой язык');
+  assert.notStrictEqual(before, 'Book it');
+});
+
+ok('разметка с переносами и ссылками не теряется', () => {
+  const T = c.readDict(html);
+  assert.ok(T.en['routes.title'].includes('<br>'), 'перенос строки пропал');
+  const T2 = c.readDict(c.writeDict(html, T));
+  assert.strictEqual(T2.en['routes.title'], T.en['routes.title']);
+});
+
+ok('вне словаря файл не тронут', () => {
+  const out = c.writeDict(html, c.readDict(html));
+  const cut = s => s.replace(/const T = \{[\s\S]*?\n    \};/, '«словарь»');
+  assert.strictEqual(cut(out), cut(html), 'изменилось что-то за пределами словаря');
+});
+
+console.log('\n  проверок пройдено:', n);
