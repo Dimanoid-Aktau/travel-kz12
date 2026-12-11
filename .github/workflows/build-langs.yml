@@ -1,0 +1,50 @@
+# Пересобирает en/de/fr/it и 20 страниц туров после правки исходников.
+# Нужен потому, что админка меняет только index.html и tour-N.html,
+# а языковые версии — производные от них.
+name: Собрать языковые версии
+
+on:
+  push:
+    branches: [main]
+    # Сгенерированных файлов в списке нет намеренно: коммит этого же
+    # workflow трогает только их и потому не запускает сборку повторно.
+    paths:
+      - index.html
+      - tour-1.html
+      - tour-2.html
+      - tour-3.html
+      - tour-4.html
+      - tour-5.html
+      - tools/**
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-langs
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - run: node tools/build-langs.mjs
+
+      - name: Закоммитить, если что-то изменилось
+        run: |
+          set -eu
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Языковые версии уже актуальны — коммитить нечего."
+            exit 0
+          fi
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Пересобрать языковые версии"
+          git push
