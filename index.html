@@ -4053,7 +4053,9 @@
       date:    document.getElementById('f-date').value,
       people:  document.getElementById('f-people').value,
       comment: document.getElementById('f-comment').value.trim(),
-      consent: 'Да, ' + new Date().toISOString().slice(0, 16).replace('T', ' ')
+      /* Время Актау, как в колонке «Время»: sv-SE даёт формат ГГГГ-ММ-ДД ЧЧ:ММ:СС.
+         Было toISOString() — UTC, и согласие датировалось на 5 часов раньше брони. */
+      consent: 'Да, ' + new Date().toLocaleString('sv-SE', { timeZone: 'Asia/Oral' }).slice(0, 16)
     }).then(function (ok) {
       if (!ok) {                                   /* ничего не ушло — так и скажем */
         ftxt.textContent = sendLabel;
