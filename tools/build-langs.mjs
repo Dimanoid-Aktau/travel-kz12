@@ -10,6 +10,12 @@
 
 import { readFileSync, writeFileSync } from 'node:fs';
 
+/* Предупреждение в самом файле: без него рано или поздно кто-нибудь
+   поправит собранную страницу руками и потеряет правку. */
+const banner = (h, src) => h.replace('<head>',
+  `<head>\n  <!-- Файл собран автоматически из ${src} командой tools/build-langs.mjs.
+       Руками не править: правки затрёт следующая сборка. -->`);
+
 const SITE = 'https://travel-kz12.com';
 const src = readFileSync('index.html', 'utf8');
 
@@ -86,6 +92,7 @@ for (const [lang, meta] of Object.entries(META)) {
 
   /* Язык задан адресом: автоопределение выключаем, иначе немецкий браузер
      перепишет английскую страницу и она разойдётся с canonical. */
+  h = banner(h, 'index.html');
   h = h.replace('apply(detect());', `apply('${lang}');`);
 
   /* С языковой главной ссылки на туры должны вести на переведённые страницы. */
@@ -123,7 +130,7 @@ for (let n = 1; n <= 5; n++) {
     h = setMeta(h, 'property="og:locale"', meta.locale);
     /* Шапка, кнопки и подвал ведут на главную — на свою языковую. */
     h = h.split('href="index.html').join(`href="${lang}.html`);
-    writeFileSync(`tour-${n}-${lang}.html`, h);
+    writeFileSync(`tour-${n}-${lang}.html`, banner(h, `tour-${n}.html`));
     if (lang === 'en') console.log(`tour-${n}: заменено строк ${hits}`);
     tbuilt++;
   }
