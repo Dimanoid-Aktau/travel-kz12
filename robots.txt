@@ -7,4 +7,7 @@ Allow: /
 # Служебный скрипт доставки форм — в поиске ему делать нечего
 Disallow: /apps-script-reviews.js
 
+# Исходники админки — в поиске им делать нечего
+Disallow: /admin/
+
 Sitemap: https://travel-kz12.com/sitemap.xml
