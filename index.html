@@ -11,6 +11,12 @@
   <meta name="author" content="TRAVEL KZ12">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://travel-kz12.com/">
+  <link rel="alternate" hreflang="ru" href="https://travel-kz12.com/">
+  <link rel="alternate" hreflang="en" href="https://travel-kz12.com/en.html">
+  <link rel="alternate" hreflang="de" href="https://travel-kz12.com/de.html">
+  <link rel="alternate" hreflang="fr" href="https://travel-kz12.com/fr.html">
+  <link rel="alternate" hreflang="it" href="https://travel-kz12.com/it.html">
+  <link rel="alternate" hreflang="x-default" href="https://travel-kz12.com/">
   <!-- Icons -->
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon-96.png" sizes="96x96" type="image/png">
@@ -390,6 +396,7 @@
       border-radius: 6px;
       transition: color .2s, background .2s;
     }
+    .lang-btn { text-decoration: none; display: inline-block; }
     .lang-btn:hover { color: #fff; }
     .lang-btn.active { color: #fff; background: rgba(255,255,255,.16); }
     .lang-switch-mob { margin-top: 26px; gap: 8px; }
@@ -2205,11 +2212,11 @@
   </ul>
   <div class="nav-right">
     <div class="lang-switch" id="langSwitch">
-      <button class="lang-btn" data-lang="ru">RU</button>
-      <button class="lang-btn" data-lang="it">IT</button>
-      <button class="lang-btn" data-lang="en">EN</button>
-      <button class="lang-btn" data-lang="de">DE</button>
-      <button class="lang-btn" data-lang="fr">FR</button>
+      <a class="lang-btn" data-lang="ru" href="/?lang=ru">RU</a>
+      <a class="lang-btn" data-lang="it" href="/it.html">IT</a>
+      <a class="lang-btn" data-lang="en" href="/en.html">EN</a>
+      <a class="lang-btn" data-lang="de" href="/de.html">DE</a>
+      <a class="lang-btn" data-lang="fr" href="/fr.html">FR</a>
     </div>
     <div class="nav-social">
       <a class="nav-social-wa" href="https://wa.me/77016442444" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp">
@@ -2237,11 +2244,11 @@
   <a href="#booking" class="mob-link" data-i18n="nav.booking">Бронирование</a>
   <a href="#contacts" class="mob-link" data-i18n="nav.contacts">Контакты</a>
   <div class="lang-switch lang-switch-mob">
-    <button class="lang-btn" data-lang="ru">RU</button>
-    <button class="lang-btn" data-lang="it">IT</button>
-    <button class="lang-btn" data-lang="en">EN</button>
-    <button class="lang-btn" data-lang="de">DE</button>
-    <button class="lang-btn" data-lang="fr">FR</button>
+    <a class="lang-btn" data-lang="ru" href="/?lang=ru">RU</a>
+    <a class="lang-btn" data-lang="it" href="/it.html">IT</a>
+    <a class="lang-btn" data-lang="en" href="/en.html">EN</a>
+    <a class="lang-btn" data-lang="de" href="/de.html">DE</a>
+    <a class="lang-btn" data-lang="fr" href="/fr.html">FR</a>
   </div>
 </div>
 
@@ -2299,7 +2306,7 @@
       </div>
       <div>
         <div class="wx-temp" id="wx-temp">—°</div>
-        <div class="wx-cond" id="wx-cond">Загрузка…</div>
+        <div class="wx-cond" id="wx-cond" data-i18n="wx.loading">Загрузка…</div>
       </div>
     </div>
 
@@ -2407,7 +2414,7 @@
           <span class="tour-ph">Фото тура<small>tours/tour-1.jpg</small></span>
         </a>
         <div class="tour-body">
-          <span class="tour-num">1 день</span>
+          <span class="tour-num" data-i18n="tour1.days">1 день</span>
           <h3 class="tour-title" data-i18n="tour1.title">ОДНОДНЕВНЫЙ ТУР</h3>
           <p class="tour-desc" data-i18n="tour1.desc">Лучшие пейзажи Мангистау за один насыщенный день. Загадочные шарообразные конкреции Торыша, белая гора Шеркала и фантастическая Долина Замков Айракты — с обедом прямо в степи под открытым небом.</p>
           <div class="tour-price">
@@ -2431,7 +2438,7 @@
           <span class="tour-ph">Фото тура<small>tours/tour-2.jpg</small></span>
         </a>
         <div class="tour-body">
-          <span class="tour-num">3 дня</span>
+          <span class="tour-num" data-i18n="tour2.days">3 дня</span>
           <h3 class="tour-title" data-i18n="tour2.title">ТРЕХДНЕВНЫЙ ТУР</h3>
           <p class="tour-desc" data-i18n="tour2.desc">Трёхдневное погружение в самые фотогеничные места Мангистау. Острые белые пики Бозжыры на фоне синего неба, бескрайние плато Тузбаира и красные скалы Кызылкупа — незабываемый опыт для искателей приключений.</p>
           <div class="tour-price">
@@ -2455,7 +2462,7 @@
           <span class="tour-ph">Фото тура<small>tours/tour-3.jpg</small></span>
         </a>
         <div class="tour-body">
-          <span class="tour-num">5 дней</span>
+          <span class="tour-num" data-i18n="tour3.days">5 дней</span>
           <h3 class="tour-title" data-i18n="tour3.title">ПЯТИДНЕВНЫЙ ТУР</h3>
           <p class="tour-desc" data-i18n="tour3.desc">Пять дней по самым мистическим и живописным местам полуострова. Загадочная впадина Жыгылган, древний подземный некрополь Шакпак-Ата и грандиозные пейзажи плато Тузбаир и Бозжыра.</p>
           <div class="tour-price">
@@ -2479,7 +2486,7 @@
           <span class="tour-ph">Фото тура<small>tours/tour-4.jpg</small></span>
         </a>
         <div class="tour-body">
-          <span class="tour-num">7 дней</span>
+          <span class="tour-num" data-i18n="tour4.days">7 дней</span>
           <h3 class="tour-title" data-i18n="tour4.title">СЕМИДНЕВНЫЙ ТУР</h3>
           <p class="tour-desc" data-i18n="tour4.desc">Полное погружение в Мангистау за семь дней. Султан Эпе, белые скалы Сенека, глубокие каньоны Бокты — все знаковые места на одном грандиозном маршруте от побережья до самых отдалённых уголков полуострова.</p>
           <div class="tour-price">
@@ -2503,7 +2510,7 @@
           <span class="tour-ph">Фото тура<small>tours/tour-5.jpg</small></span>
         </a>
         <div class="tour-body">
-          <span class="tour-num">8 дней</span>
+          <span class="tour-num" data-i18n="tour5.days">8 дней</span>
           <h3 class="tour-title" data-i18n="tour5.title">ВОСЬМИДНЕВНЫЙ ТУР</h3>
           <p class="tour-desc" data-i18n="tour5.desc">Флагманский тур для тех, кто хочет увидеть абсолютно всё. Ко всем точкам семидневного маршрута добавляется знаменитая впадина Карынжарык — одна из крупнейших на планете. Настоящая экспедиция в сердце дикого Казахстана.</p>
           <div class="tour-price">
@@ -3146,6 +3153,7 @@
   (function () {
     const T = {
       en: {
+        'tour1.days':'1 day','tour2.days':'3 days','tour3.days':'5 days','tour4.days':'7 days','tour5.days':'8 days','wx.loading':'Loading…',
         'nav.routes':'Routes','nav.about':'About us','nav.gallery':'Gallery','nav.reviews':'Reviews','nav.booking':'Booking','nav.contacts':'Contacts','nav.book':'Book now',
         'hero.eyebrow':'TOURS OF','hero.mang':'MANGYSTAU','hero.book':'Book now','hero.scroll':'Scroll',
         'stats.guests':'Happy guests','stats.routes':'Routes','stats.years':'Years of experience',
@@ -3222,6 +3230,7 @@
         'footer.rights':'© 2026&nbsp;TRAVEL_KZ12. All rights reserved.','footer.tagline':'Mangystau tours · Aktau · Kazakhstan'
       },
       de: {
+        'tour1.days':'1 Tag','tour2.days':'3 Tage','tour3.days':'5 Tage','tour4.days':'7 Tage','tour5.days':'8 Tage','wx.loading':'Lädt…',
         'nav.routes':'Routen','nav.about':'Über uns','nav.gallery':'Galerie','nav.reviews':'Bewertungen','nav.booking':'Buchung','nav.contacts':'Kontakt','nav.book':'Jetzt buchen',
         'hero.eyebrow':'TOUREN DURCH','hero.mang':'MANGYSTAU','hero.book':'Jetzt buchen','hero.scroll':'Scrollen',
         'stats.guests':'Zufriedene Gäste','stats.routes':'Routen','stats.years':'Jahre Erfahrung',
@@ -3298,6 +3307,7 @@
         'footer.rights':'© 2026&nbsp;TRAVEL_KZ12. Alle Rechte vorbehalten.','footer.tagline':'Mangystau-Touren · Aktau · Kasachstan'
       },
       fr: {
+        'tour1.days':'1 jour','tour2.days':'3 jours','tour3.days':'5 jours','tour4.days':'7 jours','tour5.days':'8 jours','wx.loading':'Chargement…',
         'nav.routes':'Itinéraires','nav.about':'À propos','nav.gallery':'Galerie','nav.reviews':'Avis','nav.booking':'Réservation','nav.contacts':'Contact','nav.book':'Réserver',
         'hero.eyebrow':'TOURS DU','hero.mang':'MANGYSTAU','hero.book':'Réserver','hero.scroll':'Défiler',
         'stats.guests':'Clients satisfaits','stats.routes':'Itinéraires','stats.years':'Ans d’expérience',
@@ -3374,6 +3384,7 @@
         'footer.rights':'© 2026&nbsp;TRAVEL_KZ12. Tous droits réservés.','footer.tagline':'Tours du Mangystau · Aktaou · Kazakhstan'
       },
       it: {
+        'tour1.days':'1 giorno','tour2.days':'3 giorni','tour3.days':'5 giorni','tour4.days':'7 giorni','tour5.days':'8 giorni','wx.loading':'Caricamento…',
         'nav.routes':'Itinerari','nav.about':'Chi siamo','nav.gallery':'Galleria','nav.reviews':'Recensioni','nav.booking':'Prenotazione','nav.contacts':'Contatti','nav.book':'Prenota',
         'hero.eyebrow':'TOUR DEL','hero.mang':'MANGYSTAU','hero.book':'Prenota','hero.scroll':'Scorri',
         'stats.guests':'Ospiti soddisfatti','stats.routes':'Itinerari','stats.years':'Anni di esperienza',
@@ -4037,8 +4048,19 @@
 
   /* ── Weather Panel (Open-Meteo, Aktau) ── */
   (function() {
-    const RU_D = ['Вс','Пн','Вт','Ср','Чт','Пт','Сб'];
-    const RU_M = ['янв','фев','мар','апр','май','июн','июл','авг','сен','окт','ноя','дек'];
+    /* Язык страницы: на en.html и прочих он стоит в <html lang>, на главной
+       его выставляет apply() до того, как сюда дойдёт очередь. */
+    const wxLang = () => document.documentElement.lang || 'ru';
+    /* Дни и месяцы умеет сама платформа — таблиц для них не держим.
+       Описания погоды она не переводит, поэтому только они здесь. */
+    const WX_T = {
+      ru:{c:['Ясно','Малооблачно','Облачно','Туман','Дождь','Снег','Ливень','Гроза'],feels:'Ощущ. ',kmh:' км/ч',no:'Нет данных'},
+      en:{c:['Clear','Partly cloudy','Cloudy','Fog','Rain','Snow','Showers','Thunderstorm'],feels:'Feels ',kmh:' km/h',no:'No data'},
+      de:{c:['Klar','Heiter','Bewölkt','Nebel','Regen','Schnee','Schauer','Gewitter'],feels:'Gefühlt ',kmh:' km/h',no:'Keine Daten'},
+      fr:{c:['Dégagé','Peu nuageux','Nuageux','Brouillard','Pluie','Neige','Averses','Orage'],feels:'Ressenti ',kmh:' km/h',no:'Pas de données'},
+      it:{c:['Sereno','Poco nuvoloso','Nuvoloso','Nebbia','Pioggia','Neve','Rovesci','Temporale'],feels:'Percepita ',kmh:' km/h',no:'Nessun dato'}
+    };
+    const wxT = () => WX_T[wxLang()] || WX_T.ru;
 
     function wType(c) {
       if (c === 0) return 'sun';
@@ -4051,14 +4073,15 @@
       return 'storm';
     }
     function wText(c) {
-      if (c === 0) return 'Ясно';
-      if (c <= 2)  return 'Малооблачно';
-      if (c <= 3)  return 'Облачно';
-      if (c <= 48) return 'Туман';
-      if (c <= 67) return 'Дождь';
-      if (c <= 77) return 'Снег';
-      if (c <= 82) return 'Ливень';
-      return 'Гроза';
+      const w = wxT().c;
+      if (c === 0) return w[0];
+      if (c <= 2)  return w[1];
+      if (c <= 3)  return w[2];
+      if (c <= 48) return w[3];
+      if (c <= 67) return w[4];
+      if (c <= 77) return w[5];
+      if (c <= 82) return w[6];
+      return w[7];
     }
 
     function wIcon(type, sz) {
@@ -4089,7 +4112,7 @@
     /* Set today's date */
     var now = new Date();
     document.getElementById('wx-date').textContent =
-      RU_D[now.getDay()] + ', ' + now.getDate() + ' ' + RU_M[now.getMonth()];
+      now.toLocaleDateString(wxLang(), { weekday: 'short', day: 'numeric', month: 'short' });
 
     /* Fetch Aktau weather */
     var url = 'https://api.open-meteo.com/v1/forecast' +
@@ -4105,21 +4128,21 @@
         document.getElementById('wx-icon').innerHTML  = wIcon(wType(c.weather_code), 52);
         document.getElementById('wx-temp').textContent = Math.round(c.temperature_2m) + '°';
         document.getElementById('wx-cond').textContent = wText(c.weather_code);
-        document.getElementById('wx-feels').textContent = 'Ощущ. ' + Math.round(c.apparent_temperature) + '°C';
-        document.getElementById('wx-wind').textContent  = Math.round(c.wind_speed_10m) + ' км/ч';
+        document.getElementById('wx-feels').textContent = wxT().feels + Math.round(c.apparent_temperature) + '°C';
+        document.getElementById('wx-wind').textContent  = Math.round(c.wind_speed_10m) + wxT().kmh;
         document.getElementById('wx-humid').textContent = Math.round(c.relative_humidity_2m) + '%';
         for (var i = 1; i <= 6; i++) {
           var row = document.querySelector('[data-day="'+i+'"]');
           if (!row) continue;
           var dt = new Date(dy.time[i] + 'T00:00:00');
-          row.querySelector('.wx-day-name').textContent = RU_D[dt.getDay()];
+          row.querySelector('.wx-day-name').textContent = dt.toLocaleDateString(wxLang(), { weekday: 'short' });
           row.querySelector('.wx-day-icon').innerHTML   = wIcon(wType(dy.weather_code[i]), 22);
           row.querySelector('.wx-day-max').textContent  = Math.round(dy.temperature_2m_max[i]) + '°';
           row.querySelector('.wx-day-min').textContent  = Math.round(dy.temperature_2m_min[i]) + '°';
         }
       })
       .catch(function(){
-        document.getElementById('wx-cond').textContent = 'Нет данных';
+        document.getElementById('wx-cond').textContent = wxT().no;
       });
   })();
 </script>
