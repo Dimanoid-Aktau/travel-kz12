@@ -16,10 +16,19 @@ ok('поля находятся и разложены по разделам', ()
   assert.ok(f.some(x => x.rich), 'поля с разметкой не распознаны');
 });
 
-ok('запись того же значения не меняет файл ни на байт', () => {
+ok('повторная запись прочитанного ничего не меняет', () => {
+  let once = html;
+  for (const f of c.extractFields(html)) once = c.setField(once, f.key, f.html);
+  let twice = once;
+  for (const f of c.extractFields(once)) twice = c.setField(twice, f.key, f.html);
+  assert.strictEqual(twice, once, 'правка не устойчива: второй проход меняет файл');
+});
+
+ok('отличие от исходника — только отступы внутри тегов', () => {
   let out = html;
   for (const f of c.extractFields(html)) out = c.setField(out, f.key, f.html);
-  assert.strictEqual(out, html, 'файл изменился при записи прежних значений');
+  const squash = s => s.replace(/>\s+/g, '>').replace(/\s+</g, '<');
+  assert.strictEqual(squash(out), squash(html), 'изменился не только пробельный мусор');
 });
 
 ok('правка расходится по всем местам одного ключа', () => {

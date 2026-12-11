@@ -59,7 +59,9 @@ function extractFields(html) {
     out.push({
       key: key,
       section: sectionOf(key),
-      html: inner,
+      /* Отступы из исходника человеку показывать нечего: в поле ввода
+         они выглядят как пустая первая строка, а вёрстке безразличны. */
+      html: inner.trim(),
       rich: /<\w/.test(inner)          // внутри есть разметка — править как текст нельзя
     });
   }

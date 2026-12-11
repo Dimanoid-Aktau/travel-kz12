@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<style>
+  :root { --line:#dfe3e8; --ink:#1b2430; --dim:#6b7684; --accent:#1f6feb; --ok:#1a7f37; --bad:#b42318; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:#f6f7f9; }
+  header { position:sticky; top:0; z-index:5; background:#fff; border-bottom:1px solid var(--line); padding:14px 20px; display:flex; align-items:center; gap:14px; }
+  header b { font-size:17px; }
+  .hint { color:var(--dim); font-size:14px; }
+  nav { display:flex; gap:4px; padding:12px 20px 0; }
+  nav button { font:inherit; padding:9px 18px; border:1px solid var(--line); background:#fff; border-radius:8px 8px 0 0; cursor:pointer; }
+  nav button[aria-selected=true] { border-bottom-color:#fff; font-weight:600; }
+  main { padding:0 20px 60px; }
+  .tab { display:none; background:#fff; border:1px solid var(--line); border-radius:0 8px 8px 8px; padding:8px 0; }
+  .tab.on { display:block; }
+  details { border-bottom:1px solid var(--line); }
+  details:last-child { border-bottom:0; }
+  summary { padding:14px 20px; cursor:pointer; font-weight:600; }
+  summary::marker { color:var(--dim); }
+  .count { color:var(--dim); font-weight:400; font-size:14px; }
+  .field { padding:14px 20px 18px; border-top:1px dashed var(--line); }
+  .field textarea, .rich { width:100%; font:inherit; padding:10px 12px; border:1px solid var(--line); border-radius:8px; background:#fff; min-height:44px; }
+  .field textarea { resize:vertical; }
+  .rich:focus, .field textarea:focus { outline:2px solid var(--accent); outline-offset:-1px; }
+  .row { display:flex; gap:10px; align-items:center; margin-top:10px; min-height:34px; }
+  button.save { font:inherit; font-weight:600; padding:8px 18px; border:0; border-radius:8px; background:var(--accent); color:#fff; cursor:pointer; }
+  button.save[disabled] { background:#c9ced6; cursor:default; }
+  .msg { font-size:14px; }
+  .msg.ok { color:var(--ok); } .msg.bad { color:var(--bad); }
+  .tr { margin-top:8px; font-size:14px; color:var(--dim); display:grid; grid-template-columns:30px 1fr; gap:2px 8px; }
+  .price { display:flex; align-items:center; gap:12px; padding:12px 20px; border-top:1px dashed var(--line); flex-wrap:wrap; }
+  .price label { min-width:230px; }
+  .price input { font:inherit; width:130px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; }
+  .imgs { display:grid; grid-template-columns:repeat(auto-fill,minmax(160px,1fr)); gap:14px; padding:16px 20px; }
+  .img { border:1px solid var(--line); border-radius:8px; overflow:hidden; background:#fff; }
+  .img img { width:100%; height:110px; object-fit:cover; display:block; background:#eee; }
+  .img .n { font-size:13px; padding:7px 9px; color:var(--dim); word-break:break-all; }
+  .img button { width:100%; border:0; border-top:1px solid var(--line); background:#fafbfc; font:inherit; font-size:14px; padding:8px; cursor:pointer; }
+  .wait { padding:40px 20px; color:var(--dim); }
+</style>
+</head>
+<body>
+<header>
+  <b>Админка TRAVEL KZ12</b>
+  <span class="hint">Правки появляются на сайте через 1–2 минуты</span>
+  <span id="who" class="hint" style="margin-left:auto"></span>
+</header>
+<nav>
+  <button data-tab="texts" aria-selected="true">Тексты</button>
+  <button data-tab="prices" aria-selected="false">Цены</button>
+  <button data-tab="images" aria-selected="false">Картинки</button>
+</nav>
+<main>
+  <div class="tab on" id="texts"><div class="wait">Загружаю тексты сайта…</div></div>
+  <div class="tab" id="prices"><div class="wait">Загружаю цены…</div></div>
+  <div class="tab" id="images"><div class="wait">Нажми вкладку «Картинки», чтобы загрузить список.</div></div>
+</main>
+
+<script>
+/* Разметка, которую разрешено оставлять в тексте. Всё остальное
+   вырезается: в поле можно вставить что угодно из Word или с сайта,
+   а это уходит прямо на живую страницу. */
+var ALLOWED = { BR:[], P:[], B:[], STRONG:[], I:[], EM:[], U:[], UL:[], OL:[], LI:[], SPAN:[], A:['href'] };
+/* Эти выбрасываем вместе с содержимым: развернуть их значило бы
+   оставить на странице текст скрипта или таблицу стилей. */
+var DROP = { SCRIPT:1, STYLE:1, NOSCRIPT:1, IFRAME:1, OBJECT:1, EMBED:1, TEMPLATE:1, HEAD:1 };
+
+function clean(root) {
+  var walk = function (node) {
+    var kids = Array.prototype.slice.call(node.childNodes);
+    kids.forEach(function (ch) {
+      if (ch.nodeType === 3) return;                       // текст — оставляем
+      if (ch.nodeType !== 1) { ch.remove(); return; }      // комментарии и прочее
+      if (DROP[ch.tagName]) { ch.remove(); return; }       // вместе с содержимым
+      var allowed = ALLOWED[ch.tagName];
+      if (!allowed) {                                      // тег не разрешён — разворачиваем
+        while (ch.firstChild) node.insertBefore(ch.firstChild, ch);
+        ch.remove();
+        return;
+      }
+      Array.prototype.slice.call(ch.attributes).forEach(function (a) {
+        if (allowed.indexOf(a.name) === -1) ch.removeAttribute(a.name);
+      });
+      if (ch.tagName === 'A' && !/^(https?:|mailto:|tel:|#|\/)/i.test(ch.getAttribute('href') || '')) {
+        ch.removeAttribute('href');                        // javascript: и прочее
+      }
+      walk(ch);
+    });
+  };
+  walk(root);
+  return root.innerHTML.replace(/\u00a0/g, ' ').trim();
+}
+
+/* 1 поле, 2 поля, 5 полей — иначе подпись читается как машинная. */
+function plural(n, one, few, many) {
+  var a = Math.abs(n) % 100, b = a % 10;
+  var w = (a > 10 && a < 20) || b > 4 || b === 0 ? many : (b === 1 ? one : few);
+  return n + ' ' + w;
+}
+
+function el(tag, attrs, text) {
+  var n = document.createElement(tag);
+  for (var k in attrs) n.setAttribute(k, attrs[k]);
+  if (text != null) n.textContent = text;
+  return n;
+}
+
+/* ---------- вкладки ---------- */
+document.querySelectorAll('nav button').forEach(function (b) {
+  b.onclick = function () {
+    document.querySelectorAll('nav button').forEach(function (x) { x.setAttribute('aria-selected', x === b); });
+    document.querySelectorAll('.tab').forEach(function (t) { t.classList.toggle('on', t.id === b.dataset.tab); });
+    if (b.dataset.tab === 'images') loadImages();
+  };
+});
+
+/* ---------- тексты и цены ---------- */
+google.script.run
+  .withSuccessHandler(render)
+  .withFailureHandler(function (e) { fail('texts', e); fail('prices', e); })
+  .loadContent();
+
+function fail(id, e) {
+  var box = document.getElementById(id);
+  box.innerHTML = '';
+  box.appendChild(el('div', { class: 'wait msg bad' }, 'Не удалось загрузить: ' + e.message));
+}
+
+function render(data) {
+  var box = document.getElementById('texts');
+  box.innerHTML = '';
+  data.sections.forEach(function (title) {
+    var items = data.fields.filter(function (f) { return f.section === title; });
+    if (!items.length) return;
+    var d = el('details');
+    var s = el('summary'); s.append(title + ' ');
+    s.appendChild(el('span', { class: 'count' }, plural(items.length, 'поле', 'поля', 'полей')));
+    d.appendChild(s);
+    items.forEach(function (f) { d.appendChild(fieldBox(f)); });
+    box.appendChild(d);
+  });
+  renderPrices(data.prices);
+}
+
+function fieldBox(f) {
+  var wrap = el('div', { class: 'field' });
+  var input;
+  if (f.rich) {
+    input = el('div', { class: 'rich', contenteditable: 'true' });
+    input.innerHTML = f.html;
+  } else {
+    input = el('textarea', { rows: f.html.length > 90 ? 3 : 1 });
+    input.value = f.html;
+  }
+  wrap.appendChild(input);
+
+  var row = el('div', { class: 'row' });
+  var btn = el('button', { class: 'save', disabled: 'disabled' }, 'Сохранить');
+  var msg = el('span', { class: 'msg' });
+  row.appendChild(btn); row.appendChild(msg);
+  wrap.appendChild(row);
+
+  var current = f.html;
+  var read = function () { return f.rich ? clean(input) : input.value.trim(); };
+  var touched = function () {
+    var changed = read() !== current;
+    if (changed) btn.removeAttribute('disabled'); else btn.setAttribute('disabled', 'disabled');
+    msg.textContent = '';
+  };
+  input.addEventListener('input', touched);
+  input.addEventListener('blur', touched);
+
+  btn.onclick = function () {
+    var value = read();
+    if (!value) { msg.className = 'msg bad'; msg.textContent = 'Пустое поле сохранять нельзя'; return; }
+    btn.setAttribute('disabled', 'disabled');
+    msg.className = 'msg'; msg.textContent = 'Сохраняю и перевожу…';
+    google.script.run
+      .withSuccessHandler(function (r) {
+        current = value;
+        msg.className = 'msg ok';
+        msg.textContent = 'Сохранено. На сайте — через 1–2 минуты.';
+        var old = wrap.querySelector('.tr'); if (old) old.remove();
+        var tr = el('div', { class: 'tr' });
+        ['en', 'de', 'fr', 'it'].forEach(function (l) {
+          tr.appendChild(el('span', {}, l.toUpperCase()));
+          tr.appendChild(el('span', {}, (r.translations[l] || '').replace(/<[^>]*>/g, ' ')));
+        });
+        wrap.appendChild(tr);
+      })
+      .withFailureHandler(function (e) {
+        btn.removeAttribute('disabled');
+        msg.className = 'msg bad'; msg.textContent = 'Ошибка: ' + e.message;
+      })
+      .saveText(f.key, value);
+  };
+  return wrap;
+}
+
+function renderPrices(prices) {
+  var box = document.getElementById('prices');
+  box.innerHTML = '';
+  prices.sort(function (a, b) { return a.tour - b.tour || a.id.localeCompare(b.id); });
+  prices.forEach(function (p) {
+    var row = el('div', { class: 'price' });
+    row.appendChild(el('label', {}, 'Тур ' + p.tour + ' — ' + p.kind));
+    var input = el('input'); input.value = p.value;
+    var btn = el('button', { class: 'save', disabled: 'disabled' }, 'Сохранить');
+    var msg = el('span', { class: 'msg' });
+    var current = p.value;
+    input.oninput = function () {
+      if (input.value.trim() && input.value.trim() !== current) btn.removeAttribute('disabled');
+      else btn.setAttribute('disabled', 'disabled');
+      msg.textContent = '';
+    };
+    btn.onclick = function () {
+      btn.setAttribute('disabled', 'disabled');
+      msg.className = 'msg'; msg.textContent = 'Сохраняю…';
+      google.script.run
+        .withSuccessHandler(function () { current = input.value.trim(); msg.className = 'msg ok'; msg.textContent = 'Сохранено'; })
+        .withFailureHandler(function (e) { btn.removeAttribute('disabled'); msg.className = 'msg bad'; msg.textContent = e.message; })
+        .savePrice(p.id, input.value.trim());
+    };
+    row.appendChild(input); row.appendChild(btn); row.appendChild(msg);
+    box.appendChild(row);
+  });
+}
+
+/* ---------- картинки ---------- */
+var imagesLoaded = false;
+function loadImages() {
+  if (imagesLoaded) return;
+  imagesLoaded = true;
+  google.script.run
+    .withSuccessHandler(renderImages)
+    .withFailureHandler(function (e) { imagesLoaded = false; fail('images', e); })
+    .listImages();
+}
+
+function renderImages(groups) {
+  var box = document.getElementById('images');
+  box.innerHTML = '';
+  groups.forEach(function (g) {
+    var d = el('details'); if (g.dir === 'tours') d.setAttribute('open', '');
+    var s = el('summary'); s.append(g.title + ' ');
+    s.appendChild(el('span', { class: 'count' }, plural(g.items.length, 'файл', 'файла', 'файлов')));
+    d.appendChild(s);
+    var grid = el('div', { class: 'imgs' });
+    g.items.forEach(function (it) { grid.appendChild(imageBox(it)); });
+    d.appendChild(grid);
+    box.appendChild(d);
+  });
+}
+
+function imageBox(it) {
+  var card = el('div', { class: 'img' });
+  var img = el('img');
+  img.src = 'https://travel-kz12.com/' + it.path.split('/').map(encodeURIComponent).join('/');
+  img.alt = '';
+  card.appendChild(img);
+  card.appendChild(el('div', { class: 'n' }, it.name));
+  var btn = el('button', {}, 'Заменить');
+  var file = el('input', { type: 'file', accept: 'image/*' });
+  file.style.display = 'none';
+  btn.onclick = function () { file.click(); };
+  file.onchange = function () {
+    var f = file.files[0]; if (!f) return;
+    btn.textContent = 'Уменьшаю…';
+    shrink(f, it.path, function (base64) {
+      btn.textContent = 'Отправляю…';
+      google.script.run
+        .withSuccessHandler(function () {
+          btn.textContent = 'Заменено';
+          img.src = img.src.split('?')[0] + '?t=' + Date.now();
+        })
+        .withFailureHandler(function (e) { btn.textContent = 'Ошибка: ' + e.message; })
+        .saveImage(it.path, base64);
+    });
+  };
+  card.appendChild(btn); card.appendChild(file);
+  return card;
+}
+
+/* Фото с телефона весит 5–10 МБ и посадило бы скорость сайта.
+   Уменьшаем в браузере: страница и так открыта, сервер не нужен. */
+function shrink(file, path, done) {
+  var type = /\.webp$/i.test(path) ? 'image/webp' : (/\.png$/i.test(path) ? 'image/png' : 'image/jpeg');
+  var MAX = 2000;
+  var fr = new FileReader();
+  fr.onload = function () {
+    var im = new Image();
+    im.onload = function () {
+      var k = Math.min(1, MAX / Math.max(im.width, im.height));
+      var cv = el('canvas');
+      cv.width = Math.round(im.width * k); cv.height = Math.round(im.height * k);
+      cv.getContext('2d').drawImage(im, 0, 0, cv.width, cv.height);
+      done(cv.toDataURL(type, 0.85).split(',')[1]);
+    };
+    im.src = fr.result;
+  };
+  fr.readAsDataURL(file);
+}
+</script>
+</body>
+</html>

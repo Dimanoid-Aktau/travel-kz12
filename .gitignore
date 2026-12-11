@@ -41,3 +41,6 @@ graphify-out/
 # Tooling / local
 .claude/
 *.ps1
+
+# Локальные стенды для проверки интерфейса — в репозиторий не нужны
+*.local.html
